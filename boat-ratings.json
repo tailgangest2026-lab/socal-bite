@@ -126,9 +126,9 @@
     "trip_type": "1/2 Day AM",
     "boat": "Patriot (Avila Beach)",
     "landing": "Patriot Sportfishing",
-    "trips": 10,
-    "anglers": 224,
-    "fish": 14,
+    "trips": 9,
+    "anglers": 201,
+    "fish": 12,
     "fpa": 0.06
   },
   {
@@ -170,10 +170,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "Monte Carlo",
     "landing": "22nd Street Landing",
-    "trips": 25,
-    "anglers": 949,
-    "fish": 4351,
-    "fpa": 4.58
+    "trips": 23,
+    "anglers": 916,
+    "fish": 4240,
+    "fpa": 4.63
   },
   {
     "rank": 2,
@@ -192,10 +192,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "New Del Mar",
     "landing": "Marina Del Rey Sportfishing",
-    "trips": 11,
-    "anglers": 551,
-    "fish": 1643,
-    "fpa": 2.98
+    "trips": 10,
+    "anglers": 514,
+    "fish": 1504,
+    "fpa": 2.93
   },
   {
     "rank": 1,
@@ -214,8 +214,8 @@
     "trip_type": "1/2 Day Twilight",
     "boat": "Triton",
     "landing": "LA Waterfront Cruises and Sportfishing",
-    "trips": 25,
-    "anglers": 252,
+    "trips": 24,
+    "anglers": 242,
     "fish": 0,
     "fpa": 0
   },
@@ -247,10 +247,10 @@
     "trip_type": "3/4 Day",
     "boat": "Victory",
     "landing": "Long Beach Sportfishing",
-    "trips": 19,
-    "anglers": 768,
-    "fish": 7096,
-    "fpa": 9.24
+    "trips": 18,
+    "anglers": 724,
+    "fish": 6892,
+    "fpa": 9.52
   },
   {
     "rank": 2,
@@ -269,10 +269,10 @@
     "trip_type": "3/4 Day",
     "boat": "Spitfire",
     "landing": "Marina Del Rey Sportfishing",
-    "trips": 24,
-    "anglers": 596,
-    "fish": 1944,
-    "fpa": 3.26
+    "trips": 23,
+    "anglers": 586,
+    "fish": 1918,
+    "fpa": 3.27
   },
   {
     "rank": 4,
@@ -280,10 +280,10 @@
     "trip_type": "3/4 Day",
     "boat": "New Del Mar",
     "landing": "Marina Del Rey Sportfishing",
-    "trips": 18,
-    "anglers": 1672,
-    "fish": 3522,
-    "fpa": 2.11
+    "trips": 17,
+    "anglers": 1613,
+    "fish": 3435,
+    "fpa": 2.13
   },
   {
     "rank": 5,
@@ -291,10 +291,10 @@
     "trip_type": "3/4 Day",
     "boat": "Betty-O",
     "landing": "Marina Del Rey Sportfishing",
-    "trips": 18,
-    "anglers": 304,
-    "fish": 544,
-    "fpa": 1.79
+    "trips": 17,
+    "anglers": 293,
+    "fish": 493,
+    "fpa": 1.68
   },
   {
     "rank": 1,
@@ -346,10 +346,10 @@
     "trip_type": "Full Day",
     "boat": "Kahuna",
     "landing": "J&M Sportfishing",
-    "trips": 7,
-    "anglers": 84,
-    "fish": 832,
-    "fpa": 9.9
+    "trips": 6,
+    "anglers": 80,
+    "fish": 828,
+    "fpa": 10.35
   },
   {
     "rank": 1,
@@ -357,13 +357,24 @@
     "trip_type": "Full Day",
     "boat": "Caroline",
     "landing": "Chris' Fishing Trips",
-    "trips": 17,
-    "anglers": 213,
-    "fish": 2318,
-    "fpa": 10.88
+    "trips": 16,
+    "anglers": 201,
+    "fish": 2198,
+    "fpa": 10.94
   },
   {
     "rank": 2,
+    "region": "NorCal",
+    "trip_type": "Full Day",
+    "boat": "Check Mate",
+    "landing": "Chris' Fishing Trips",
+    "trips": 16,
+    "anglers": 242,
+    "fish": 2445,
+    "fpa": 10.1
+  },
+  {
+    "rank": 3,
     "region": "NorCal",
     "trip_type": "Full Day",
     "boat": "Outer Limits (Sausalito, CA)",
@@ -374,7 +385,7 @@
     "fpa": 10.05
   },
   {
-    "rank": 3,
+    "rank": 4,
     "region": "NorCal",
     "trip_type": "Full Day",
     "boat": "Bass-Tub",
@@ -383,17 +394,6 @@
     "anglers": 118,
     "fish": 1180,
     "fpa": 10
-  },
-  {
-    "rank": 4,
-    "region": "NorCal",
-    "trip_type": "Full Day",
-    "boat": "Check Mate",
-    "landing": "Chris' Fishing Trips",
-    "trips": 17,
-    "anglers": 254,
-    "fish": 2530,
-    "fpa": 9.96
   },
   {
     "rank": 5,
@@ -429,17 +429,6 @@
     "fpa": 8.22
   },
   {
-    "rank": 8,
-    "region": "NorCal",
-    "trip_type": "Full Day",
-    "boat": "Mega-bite",
-    "landing": "Monterey Bay Charters",
-    "trips": 5,
-    "anglers": 30,
-    "fish": 184,
-    "fpa": 6.13
-  },
-  {
     "rank": 1,
     "region": "Orange County",
     "trip_type": "1/2 Day AM",
@@ -456,10 +445,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "Reel Fun",
     "landing": "Dana Wharf Sportfishing",
-    "trips": 10,
-    "anglers": 240,
-    "fish": 1214,
-    "fpa": 5.06
+    "trips": 9,
+    "anglers": 226,
+    "fish": 1135,
+    "fpa": 5.02
   },
   {
     "rank": 3,
@@ -467,10 +456,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "Clemente",
     "landing": "Dana Wharf Sportfishing",
-    "trips": 15,
-    "anglers": 598,
-    "fish": 1963,
-    "fpa": 3.28
+    "trips": 14,
+    "anglers": 558,
+    "fish": 1740,
+    "fpa": 3.12
   },
   {
     "rank": 4,
@@ -478,10 +467,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "Western Pride",
     "landing": "Davey's Locker",
-    "trips": 20,
-    "anglers": 682,
-    "fish": 1514,
-    "fpa": 2.22
+    "trips": 19,
+    "anglers": 653,
+    "fish": 1438,
+    "fpa": 2.2
   },
   {
     "rank": 5,
@@ -522,10 +511,10 @@
     "trip_type": "3/4 Day",
     "boat": "Clemente",
     "landing": "Dana Wharf Sportfishing",
-    "trips": 16,
-    "anglers": 534,
-    "fish": 3518,
-    "fpa": 6.59
+    "trips": 15,
+    "anglers": 511,
+    "fish": 3471,
+    "fpa": 6.79
   },
   {
     "rank": 2,
@@ -544,10 +533,10 @@
     "trip_type": "3/4 Day",
     "boat": "Sum Fun",
     "landing": "Dana Wharf Sportfishing",
-    "trips": 19,
-    "anglers": 565,
-    "fish": 2807,
-    "fpa": 4.97
+    "trips": 18,
+    "anglers": 522,
+    "fish": 2654,
+    "fpa": 5.08
   },
   {
     "rank": 4,
@@ -566,10 +555,10 @@
     "trip_type": "3/4 Day",
     "boat": "Patriot (Newport)",
     "landing": "Newport Landing",
-    "trips": 9,
-    "anglers": 256,
-    "fish": 1096,
-    "fpa": 4.28
+    "trips": 8,
+    "anglers": 215,
+    "fish": 951,
+    "fpa": 4.42
   },
   {
     "rank": 6,
@@ -577,10 +566,10 @@
     "trip_type": "3/4 Day",
     "boat": "Freelance",
     "landing": "Davey's Locker",
-    "trips": 22,
-    "anglers": 1056,
-    "fish": 1949,
-    "fpa": 1.85
+    "trips": 20,
+    "anglers": 936,
+    "fish": 1904,
+    "fpa": 2.03
   },
   {
     "rank": 1,
@@ -588,10 +577,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "Southern Cal",
     "landing": "Oceanside Sea Center",
-    "trips": 19,
-    "anglers": 554,
-    "fish": 2020,
-    "fpa": 3.65
+    "trips": 18,
+    "anglers": 540,
+    "fish": 1982,
+    "fpa": 3.67
   },
   {
     "rank": 2,
@@ -632,10 +621,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "New Seaforth",
     "landing": "Seaforth Sportfishing",
-    "trips": 19,
-    "anglers": 941,
-    "fish": 1051,
-    "fpa": 1.12
+    "trips": 17,
+    "anglers": 837,
+    "fish": 997,
+    "fpa": 1.19
   },
   {
     "rank": 6,
@@ -643,10 +632,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "Daily Double",
     "landing": "Point Loma Sportfishing",
-    "trips": 15,
-    "anglers": 458,
-    "fish": 303,
-    "fpa": 0.66
+    "trips": 14,
+    "anglers": 423,
+    "fish": 261,
+    "fpa": 0.62
   },
   {
     "rank": 1,
@@ -676,10 +665,10 @@
     "trip_type": "1/2 Day PM",
     "boat": "New Seaforth",
     "landing": "Seaforth Sportfishing",
-    "trips": 17,
-    "anglers": 764,
-    "fish": 784,
-    "fpa": 1.03
+    "trips": 15,
+    "anglers": 652,
+    "fish": 768,
+    "fpa": 1.18
   },
   {
     "rank": 1,
@@ -698,8 +687,8 @@
     "trip_type": "1/2 Day Twilight",
     "boat": "Tradition",
     "landing": "Fisherman's Landing",
-    "trips": 21,
-    "anglers": 196,
+    "trips": 20,
+    "anglers": 186,
     "fish": 0,
     "fpa": 0
   },
@@ -720,10 +709,10 @@
     "trip_type": "3/4 Day",
     "boat": "Sea Watch",
     "landing": "Seaforth Sportfishing",
-    "trips": 16,
-    "anglers": 463,
-    "fish": 1810,
-    "fpa": 3.91
+    "trips": 15,
+    "anglers": 429,
+    "fish": 1744,
+    "fpa": 4.07
   },
   {
     "rank": 3,
@@ -731,10 +720,10 @@
     "trip_type": "3/4 Day",
     "boat": "Tomahawk",
     "landing": "Fisherman's Landing",
-    "trips": 11,
-    "anglers": 322,
-    "fish": 832,
-    "fpa": 2.58
+    "trips": 10,
+    "anglers": 303,
+    "fish": 806,
+    "fpa": 2.66
   },
   {
     "rank": 4,
@@ -775,10 +764,10 @@
     "trip_type": "Full Day Offshore",
     "boat": "San Diego",
     "landing": "Seaforth Sportfishing",
-    "trips": 11,
-    "anglers": 389,
-    "fish": 825,
-    "fpa": 2.12
+    "trips": 10,
+    "anglers": 353,
+    "fish": 769,
+    "fpa": 2.18
   },
   {
     "rank": 1,
@@ -863,10 +852,10 @@
     "trip_type": "3/4 Day",
     "boat": "Coral Sea",
     "landing": "Santa Barbara Landing",
-    "trips": 22,
-    "anglers": 504,
-    "fish": 5722,
-    "fpa": 11.35
+    "trips": 21,
+    "anglers": 485,
+    "fish": 5532,
+    "fpa": 11.41
   },
   {
     "rank": 2,
