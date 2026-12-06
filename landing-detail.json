@@ -7,11 +7,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Fish%20Emeryville",
     "booking_url": "",
-    "trips": 591,
+    "trips": 576,
     "boats": 13,
-    "anglers": 8227,
-    "fish": 56174,
-    "fpa": 6.83
+    "anglers": 8044,
+    "fish": 56144,
+    "fpa": 6.98
   },
   {
     "landing": "Morro Bay Landing",
@@ -23,9 +23,9 @@
     "booking_url": "https://www.morrobaylanding.com",
     "trips": 202,
     "boats": 3,
-    "anglers": 4093,
-    "fish": 32769,
-    "fpa": 8.01
+    "anglers": 4020,
+    "fish": 31853,
+    "fpa": 7.92
   },
   {
     "landing": "Patriot Sportfishing",
@@ -35,11 +35,11 @@
     "address": "1838 Harbor Dr N, Oceanside, CA 92054",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=1838%20Harbor%20Dr%20N%2C%20Oceanside%2C%20CA%2092054",
     "booking_url": "https://patriotsportfishing.com",
-    "trips": 170,
+    "trips": 164,
     "boats": 3,
-    "anglers": 2681,
-    "fish": 723,
-    "fpa": 0.27
+    "anglers": 2584,
+    "fish": 722,
+    "fpa": 0.28
   },
   {
     "landing": "22nd Street Landing",
@@ -49,25 +49,11 @@
     "address": "141 W 22nd St, San Pedro, CA 90731",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=141%20W%2022nd%20St%2C%20San%20Pedro%2C%20CA%2090731",
     "booking_url": "https://www.22ndstreet.com",
-    "trips": 361,
+    "trips": 356,
     "boats": 9,
-    "anglers": 10808,
-    "fish": 45709,
-    "fpa": 4.23
-  },
-  {
-    "landing": "Marina Del Rey Sportfishing",
-    "region": "Los Angeles County",
-    "phone": "(310) 822-3625",
-    "website": "https://mdrsf.com",
-    "address": "13759 Fiji Way, Marina Del Rey, CA 90292",
-    "google_maps_link": "https://www.google.com/maps/search/?api=1&query=13759%20Fiji%20Way%2C%20Marina%20Del%20Rey%2C%20CA%2090292",
-    "booking_url": "https://mdrsf.com",
-    "trips": 320,
-    "boats": 3,
-    "anglers": 15324,
-    "fish": 40879,
-    "fpa": 2.67
+    "anglers": 10683,
+    "fish": 45388,
+    "fpa": 4.25
   },
   {
     "landing": "Long Beach Sportfishing",
@@ -77,11 +63,25 @@
     "address": "555 Pico Ave, Long Beach, CA 90802",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=555%20Pico%20Ave%2C%20Long%20Beach%2C%20CA%2090802",
     "booking_url": "https://www.longbeachsportfishing.org",
-    "trips": 140,
+    "trips": 139,
     "boats": 4,
-    "anglers": 4667,
-    "fish": 40026,
-    "fpa": 8.58
+    "anglers": 4628,
+    "fish": 40391,
+    "fpa": 8.73
+  },
+  {
+    "landing": "Marina Del Rey Sportfishing",
+    "region": "Los Angeles County",
+    "phone": "(310) 822-3625",
+    "website": "https://mdrsf.com",
+    "address": "13759 Fiji Way, Marina Del Rey, CA 90292",
+    "google_maps_link": "https://www.google.com/maps/search/?api=1&query=13759%20Fiji%20Way%2C%20Marina%20Del%20Rey%2C%20CA%2090292",
+    "booking_url": "https://mdrsf.com",
+    "trips": 321,
+    "boats": 3,
+    "anglers": 15268,
+    "fish": 40302,
+    "fpa": 2.64
   },
   {
     "landing": "Redondo Beach Sportfishing",
@@ -91,11 +91,11 @@
     "address": "140 International Boardwalk, Redondo Beach, CA 90277",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=140%20International%20Boardwalk%2C%20Redondo%20Beach%2C%20CA%2090277",
     "booking_url": "https://www.redondosportfishing.com",
-    "trips": 115,
+    "trips": 112,
     "boats": 3,
-    "anglers": 3879,
-    "fish": 12269,
-    "fpa": 3.16
+    "anglers": 3788,
+    "fish": 11856,
+    "fpa": 3.13
   },
   {
     "landing": "LA Waterfront Cruises and Sportfishing",
@@ -105,10 +105,10 @@
     "address": "1150 Nagoya Way, San Pedro, CA 90731",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=1150%20Nagoya%20Way%2C%20San%20Pedro%2C%20CA%2090731",
     "booking_url": "https://lawaterfrontcruises.com",
-    "trips": 159,
+    "trips": 157,
     "boats": 3,
-    "anglers": 2613,
-    "fish": 7884,
+    "anglers": 2564,
+    "fish": 7732,
     "fpa": 3.02
   },
   {
@@ -119,11 +119,11 @@
     "address": "301 W Cabrillo Blvd, Santa Barbara, CA 93101",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=301%20W%20Cabrillo%20Blvd%2C%20Santa%20Barbara%2C%20CA%2093101",
     "booking_url": "https://www.pierpoint.net",
-    "trips": 30,
+    "trips": 31,
     "boats": 2,
-    "anglers": 833,
-    "fish": 6720,
-    "fpa": 8.07
+    "anglers": 864,
+    "fish": 7106,
+    "fpa": 8.22
   },
   {
     "landing": "New Rayann Sportfishing",
@@ -133,11 +133,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=New%20Rayann%20Sportfishing",
     "booking_url": "",
-    "trips": 46,
+    "trips": 45,
     "boats": 1,
-    "anglers": 669,
+    "anglers": 653,
     "fish": 2137,
-    "fpa": 3.19
+    "fpa": 3.27
   },
   {
     "landing": "J&M Sportfishing",
@@ -147,11 +147,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=J%26M%20Sportfishing",
     "booking_url": "",
-    "trips": 97,
+    "trips": 95,
     "boats": 3,
-    "anglers": 1278,
-    "fish": 11742,
-    "fpa": 9.19
+    "anglers": 1246,
+    "fish": 11467,
+    "fpa": 9.2
   },
   {
     "landing": "Chris' Fishing Trips",
@@ -161,11 +161,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Chris'%20Fishing%20Trips",
     "booking_url": "",
-    "trips": 150,
+    "trips": 151,
     "boats": 3,
-    "anglers": 2508,
-    "fish": 23521,
-    "fpa": 9.38
+    "anglers": 2522,
+    "fish": 23752,
+    "fpa": 9.42
   },
   {
     "landing": "Half Moon Bay Sportfishing",
@@ -175,11 +175,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Half%20Moon%20Bay%20Sportfishing",
     "booking_url": "",
-    "trips": 99,
+    "trips": 98,
     "boats": 1,
-    "anglers": 1374,
-    "fish": 12541,
-    "fpa": 9.13
+    "anglers": 1360,
+    "fish": 12656,
+    "fpa": 9.31
   },
   {
     "landing": "Bodega Bay Sportfishing Center",
@@ -203,11 +203,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Happy%20Hooker%20Sportfishing",
     "booking_url": "",
-    "trips": 26,
+    "trips": 28,
     "boats": 2,
-    "anglers": 462,
-    "fish": 4002,
-    "fpa": 8.66
+    "anglers": 514,
+    "fish": 4522,
+    "fpa": 8.8
   },
   {
     "landing": "Big Cs Charters",
@@ -217,11 +217,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Big%20Cs%20Charters",
     "booking_url": "",
-    "trips": 45,
+    "trips": 43,
     "boats": 2,
-    "anglers": 708,
+    "anglers": 679,
     "fish": 2650,
-    "fpa": 3.74
+    "fpa": 3.9
   },
   {
     "landing": "Bass Tub Sportfishing",
@@ -231,11 +231,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Bass%20Tub%20Sportfishing",
     "booking_url": "",
-    "trips": 19,
+    "trips": 17,
     "boats": 1,
-    "anglers": 316,
+    "anglers": 286,
     "fish": 1666,
-    "fpa": 5.27
+    "fpa": 5.83
   },
   {
     "landing": "Reel Obsession Sportfishing",
@@ -273,11 +273,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Monterey%20Bay%20Charters",
     "booking_url": "",
-    "trips": 17,
+    "trips": 16,
     "boats": 1,
-    "anglers": 90,
-    "fish": 774,
-    "fpa": 8.6
+    "anglers": 84,
+    "fish": 714,
+    "fpa": 8.5
   },
   {
     "landing": "Sonoma Coast Adventures",
@@ -329,11 +329,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Argo%20Sportfishing",
     "booking_url": "",
-    "trips": 38,
+    "trips": 36,
     "boats": 1,
-    "anglers": 181,
+    "anglers": 170,
     "fish": 144,
-    "fpa": 0.8
+    "fpa": 0.85
   },
   {
     "landing": "Barbarossa Fishing",
@@ -399,9 +399,9 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Hog%20Heaven%20Sportfishing",
     "booking_url": "",
-    "trips": 45,
+    "trips": 42,
     "boats": 1,
-    "anglers": 577,
+    "anglers": 544,
     "fish": 0,
     "fpa": 0
   },
@@ -455,11 +455,11 @@
     "address": "34675 Golden Lantern, Dana Point, CA 92629",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=34675%20Golden%20Lantern%2C%20Dana%20Point%2C%20CA%2092629",
     "booking_url": "https://www.danawharf.com",
-    "trips": 693,
+    "trips": 676,
     "boats": 10,
-    "anglers": 17849,
-    "fish": 70463,
-    "fpa": 3.95
+    "anglers": 17549,
+    "fish": 68505,
+    "fpa": 3.9
   },
   {
     "landing": "Davey's Locker",
@@ -469,11 +469,11 @@
     "address": "400 Main St, Newport Beach, CA 92661",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=400%20Main%20St%2C%20Newport%20Beach%2C%20CA%2092661",
     "booking_url": "https://www.daveyslocker.com",
-    "trips": 387,
+    "trips": 380,
     "boats": 3,
-    "anglers": 13495,
-    "fish": 46377,
-    "fpa": 3.44
+    "anglers": 13157,
+    "fish": 45468,
+    "fpa": 3.46
   },
   {
     "landing": "Newport Landing",
@@ -483,11 +483,11 @@
     "address": "309 Palm St, Newport Beach, CA 92661",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=309%20Palm%20St%2C%20Newport%20Beach%2C%20CA%2092661",
     "booking_url": "https://www.newportlanding.com",
-    "trips": 162,
+    "trips": 159,
     "boats": 3,
-    "anglers": 4763,
-    "fish": 19234,
-    "fpa": 4.04
+    "anglers": 4688,
+    "fish": 18495,
+    "fpa": 3.95
   },
   {
     "landing": "Seaforth Sportfishing",
@@ -497,11 +497,11 @@
     "address": "1717 Quivira Rd, San Diego, CA 92109",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=1717%20Quivira%20Rd%2C%20San%20Diego%2C%20CA%2092109",
     "booking_url": "https://www.seaforthlanding.com",
-    "trips": 479,
+    "trips": 470,
     "boats": 13,
-    "anglers": 14605,
-    "fish": 41425,
-    "fpa": 2.84
+    "anglers": 14330,
+    "fish": 40194,
+    "fpa": 2.8
   },
   {
     "landing": "H&M Landing",
@@ -511,11 +511,11 @@
     "address": "2803 Emerson St, San Diego, CA 92106",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=2803%20Emerson%20St%2C%20San%20Diego%2C%20CA%2092106",
     "booking_url": "https://www.hmlanding.com",
-    "trips": 442,
+    "trips": 433,
     "boats": 19,
-    "anglers": 11037,
-    "fish": 33353,
-    "fpa": 3.02
+    "anglers": 10777,
+    "fish": 31983,
+    "fpa": 2.97
   },
   {
     "landing": "Oceanside Sea Center",
@@ -525,11 +525,11 @@
     "address": "315 Harbor Dr S, Oceanside, CA 92054",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=315%20Harbor%20Dr%20S%2C%20Oceanside%2C%20CA%2092054",
     "booking_url": "https://www.oceansideseacenter.com",
-    "trips": 228,
+    "trips": 225,
     "boats": 6,
-    "anglers": 4567,
-    "fish": 23703,
-    "fpa": 5.19
+    "anglers": 4483,
+    "fish": 23023,
+    "fpa": 5.14
   },
   {
     "landing": "Fisherman's Landing",
@@ -539,11 +539,11 @@
     "address": "2838 Garrison St, San Diego, CA 92106",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=2838%20Garrison%20St%2C%20San%20Diego%2C%20CA%2092106",
     "booking_url": "https://www.fishermanslanding.com",
-    "trips": 272,
+    "trips": 263,
     "boats": 12,
-    "anglers": 6936,
-    "fish": 23337,
-    "fpa": 3.36
+    "anglers": 6612,
+    "fish": 21320,
+    "fpa": 3.22
   },
   {
     "landing": "Point Loma Sportfishing",
@@ -553,11 +553,11 @@
     "address": "1403 Scott St, San Diego, CA 92106",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=1403%20Scott%20St%2C%20San%20Diego%2C%20CA%2092106",
     "booking_url": "https://www.pointlomasportfishing.com",
-    "trips": 160,
+    "trips": 156,
     "boats": 6,
-    "anglers": 3684,
-    "fish": 8547,
-    "fpa": 2.32
+    "anglers": 3606,
+    "fish": 8118,
+    "fpa": 2.25
   },
   {
     "landing": "Helgrens Sportfishing",
@@ -581,11 +581,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=California%20Dawn%20Sportfishing",
     "booking_url": "",
-    "trips": 129,
+    "trips": 132,
     "boats": 3,
-    "anglers": 2468,
-    "fish": 13236,
-    "fpa": 5.36
+    "anglers": 2547,
+    "fish": 13724,
+    "fpa": 5.39
   },
   {
     "landing": "Lovely Martha Sportfishing",
@@ -597,9 +597,9 @@
     "booking_url": "",
     "trips": 66,
     "boats": 1,
-    "anglers": 1269,
+    "anglers": 1288,
     "fish": 3846,
-    "fpa": 3.03
+    "fpa": 2.99
   },
   {
     "landing": "Reel Addiction Sportfishing",
@@ -623,11 +623,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Right%20Hook%20Sportfishing",
     "booking_url": "",
-    "trips": 50,
+    "trips": 48,
     "boats": 2,
-    "anglers": 286,
+    "anglers": 278,
     "fish": 864,
-    "fpa": 3.02
+    "fpa": 3.11
   },
   {
     "landing": "Berkeley Charter Boats",
@@ -637,9 +637,9 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Berkeley%20Charter%20Boats",
     "booking_url": "",
-    "trips": 70,
+    "trips": 69,
     "boats": 1,
-    "anglers": 1012,
+    "anglers": 999,
     "fish": 160,
     "fpa": 0.16
   },
@@ -651,11 +651,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Riptide%20Sportfishing",
     "booking_url": "",
-    "trips": 41,
+    "trips": 40,
     "boats": 1,
-    "anglers": 430,
+    "anglers": 418,
     "fish": 3700,
-    "fpa": 8.6
+    "fpa": 8.85
   },
   {
     "landing": "Santa Barbara Landing",
@@ -665,11 +665,11 @@
     "address": "301 W Cabrillo Blvd, Santa Barbara, CA 93101",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=301%20W%20Cabrillo%20Blvd%2C%20Santa%20Barbara%2C%20CA%2093101",
     "booking_url": "https://sblanding.com",
-    "trips": 164,
+    "trips": 163,
     "boats": 2,
-    "anglers": 3715,
-    "fish": 41723,
-    "fpa": 11.23
+    "anglers": 3684,
+    "fish": 40532,
+    "fpa": 11
   },
   {
     "landing": "Ventura Harbor Sportfishing",
@@ -679,11 +679,11 @@
     "address": "1449 Spinnaker Dr, Ventura, CA 93001",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=1449%20Spinnaker%20Dr%2C%20Ventura%2C%20CA%2093001",
     "booking_url": "https://www.venturasportfishing.com",
-    "trips": 90,
+    "trips": 85,
     "boats": 4,
-    "anglers": 2257,
-    "fish": 14999,
-    "fpa": 6.65
+    "anglers": 2136,
+    "fish": 13959,
+    "fpa": 6.54
   },
   {
     "landing": "Channel Islands Sportfishing",
@@ -693,11 +693,11 @@
     "address": "4151 Victoria Ave, Oxnard, CA 93035",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=4151%20Victoria%20Ave%2C%20Oxnard%2C%20CA%2093035",
     "booking_url": "https://www.channelislandssportfishing.com",
-    "trips": 657,
+    "trips": 645,
     "boats": 12,
-    "anglers": 14825,
-    "fish": 107996,
-    "fpa": 7.28
+    "anglers": 14515,
+    "fish": 105046,
+    "fpa": 7.24
   },
   {
     "landing": "Hooks Landing",
@@ -707,10 +707,10 @@
     "address": "204 E 17th St, Costa Mesa, CA 92627",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=204%20E%2017th%20St%2C%20Costa%20Mesa%2C%20CA%2092627",
     "booking_url": "https://hooksupsportfishing.com",
-    "trips": 29,
+    "trips": 27,
     "boats": 1,
-    "anglers": 847,
-    "fish": 10584,
-    "fpa": 12.5
+    "anglers": 759,
+    "fish": 9375,
+    "fpa": 12.35
   }
 ]
