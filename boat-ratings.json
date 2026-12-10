@@ -5,13 +5,24 @@
     "trip_type": "Full Day",
     "boat": "Sea Wolf",
     "landing": "Fish Emeryville",
-    "trips": 24,
-    "anglers": 472,
-    "fish": 4580,
-    "fpa": 9.7
+    "trips": 25,
+    "anglers": 493,
+    "fish": 4790,
+    "fpa": 9.72
   },
   {
     "rank": 2,
+    "region": "Alameda County",
+    "trip_type": "Full Day",
+    "boat": "New Huck Finn",
+    "landing": "Fish Emeryville",
+    "trips": 30,
+    "anglers": 616,
+    "fish": 5852,
+    "fpa": 9.5
+  },
+  {
+    "rank": 3,
     "region": "Alameda County",
     "trip_type": "Full Day",
     "boat": "C Gull II",
@@ -19,17 +30,6 @@
     "trips": 19,
     "anglers": 351,
     "fish": 3331,
-    "fpa": 9.49
-  },
-  {
-    "rank": 3,
-    "region": "Alameda County",
-    "trip_type": "Full Day",
-    "boat": "New Huck Finn",
-    "landing": "Fish Emeryville",
-    "trips": 29,
-    "anglers": 600,
-    "fish": 5692,
     "fpa": 9.49
   },
   {
@@ -203,8 +203,8 @@
     "trip_type": "1/2 Day Twilight",
     "boat": "Triton",
     "landing": "LA Waterfront Cruises and Sportfishing",
-    "trips": 22,
-    "anglers": 226,
+    "trips": 23,
+    "anglers": 236,
     "fish": 0,
     "fpa": 0
   },
@@ -258,10 +258,10 @@
     "trip_type": "3/4 Day",
     "boat": "Spitfire",
     "landing": "Marina Del Rey Sportfishing",
-    "trips": 18,
-    "anglers": 462,
-    "fish": 1406,
-    "fpa": 3.04
+    "trips": 19,
+    "anglers": 474,
+    "fish": 1479,
+    "fpa": 3.12
   },
   {
     "rank": 4,
@@ -269,10 +269,10 @@
     "trip_type": "3/4 Day",
     "boat": "New Del Mar",
     "landing": "Marina Del Rey Sportfishing",
-    "trips": 15,
-    "anglers": 1334,
-    "fish": 2412,
-    "fpa": 1.81
+    "trips": 16,
+    "anglers": 1375,
+    "fish": 2632,
+    "fpa": 1.91
   },
   {
     "rank": 5,
@@ -280,10 +280,10 @@
     "trip_type": "3/4 Day",
     "boat": "Betty-O",
     "landing": "Marina Del Rey Sportfishing",
-    "trips": 14,
-    "anglers": 266,
-    "fish": 472,
-    "fpa": 1.77
+    "trips": 15,
+    "anglers": 275,
+    "fish": 513,
+    "fpa": 1.87
   },
   {
     "rank": 1,
@@ -401,10 +401,10 @@
     "trip_type": "Full Day",
     "boat": "Surf Scooter",
     "landing": "Bodega Bay Sportfishing Center",
-    "trips": 24,
-    "anglers": 427,
-    "fish": 4074,
-    "fpa": 9.54
+    "trips": 25,
+    "anglers": 446,
+    "fish": 4264,
+    "fpa": 9.56
   },
   {
     "rank": 6,
@@ -500,10 +500,10 @@
     "trip_type": "3/4 Day",
     "boat": "Clemente",
     "landing": "Dana Wharf Sportfishing",
-    "trips": 12,
-    "anglers": 328,
-    "fish": 2424,
-    "fpa": 7.39
+    "trips": 13,
+    "anglers": 344,
+    "fish": 2584,
+    "fpa": 7.51
   },
   {
     "rank": 2,
@@ -553,6 +553,17 @@
     "rank": 1,
     "region": "San Diego County",
     "trip_type": "1/2 Day AM",
+    "boat": "Chubasco II",
+    "landing": "Oceanside Sea Center",
+    "trips": 5,
+    "anglers": 70,
+    "fish": 376,
+    "fpa": 5.37
+  },
+  {
+    "rank": 2,
+    "region": "San Diego County",
+    "trip_type": "1/2 Day AM",
     "boat": "Southern Cal",
     "landing": "Oceanside Sea Center",
     "trips": 15,
@@ -561,7 +572,7 @@
     "fpa": 4.02
   },
   {
-    "rank": 2,
+    "rank": 3,
     "region": "San Diego County",
     "trip_type": "1/2 Day AM",
     "boat": "Sea Watch",
@@ -572,7 +583,7 @@
     "fpa": 2.09
   },
   {
-    "rank": 3,
+    "rank": 4,
     "region": "San Diego County",
     "trip_type": "1/2 Day AM",
     "boat": "Premier",
@@ -583,7 +594,7 @@
     "fpa": 1.83
   },
   {
-    "rank": 4,
+    "rank": 5,
     "region": "San Diego County",
     "trip_type": "1/2 Day AM",
     "boat": "Dolphin",
@@ -594,18 +605,18 @@
     "fpa": 1.65
   },
   {
-    "rank": 5,
+    "rank": 6,
     "region": "San Diego County",
     "trip_type": "1/2 Day AM",
     "boat": "New Seaforth",
     "landing": "Seaforth Sportfishing",
-    "trips": 15,
-    "anglers": 689,
-    "fish": 867,
+    "trips": 16,
+    "anglers": 695,
+    "fish": 878,
     "fpa": 1.26
   },
   {
-    "rank": 6,
+    "rank": 7,
     "region": "San Diego County",
     "trip_type": "1/2 Day AM",
     "boat": "Daily Double",
@@ -643,10 +654,10 @@
     "trip_type": "1/2 Day PM",
     "boat": "New Seaforth",
     "landing": "Seaforth Sportfishing",
-    "trips": 13,
-    "anglers": 486,
-    "fish": 565,
-    "fpa": 1.16
+    "trips": 15,
+    "anglers": 506,
+    "fish": 583,
+    "fpa": 1.15
   },
   {
     "rank": 1,
@@ -709,10 +720,10 @@
     "trip_type": "3/4 Day",
     "boat": "Dolphin",
     "landing": "Fisherman's Landing",
-    "trips": 7,
-    "anglers": 208,
-    "fish": 645,
-    "fpa": 3.1
+    "trips": 8,
+    "anglers": 253,
+    "fish": 829,
+    "fpa": 3.28
   },
   {
     "rank": 5,
@@ -731,10 +742,10 @@
     "trip_type": "Full Day",
     "boat": "San Diego",
     "landing": "Seaforth Sportfishing",
-    "trips": 6,
-    "anglers": 183,
-    "fish": 487,
-    "fpa": 2.66
+    "trips": 7,
+    "anglers": 218,
+    "fish": 667,
+    "fpa": 3.06
   },
   {
     "rank": 1,
@@ -775,10 +786,10 @@
     "trip_type": "Full Day",
     "boat": "California Dawn II",
     "landing": "California Dawn Sportfishing",
-    "trips": 25,
-    "anglers": 593,
-    "fish": 5762,
-    "fpa": 9.72
+    "trips": 26,
+    "anglers": 611,
+    "fish": 5943,
+    "fpa": 9.73
   },
   {
     "rank": 3,
@@ -797,10 +808,10 @@
     "trip_type": "Full Day",
     "boat": "New California Dawn",
     "landing": "California Dawn Sportfishing",
-    "trips": 20,
-    "anglers": 424,
-    "fish": 3746,
-    "fpa": 8.83
+    "trips": 21,
+    "anglers": 439,
+    "fish": 3896,
+    "fpa": 8.87
   },
   {
     "rank": 5,
@@ -841,10 +852,10 @@
     "trip_type": "3/4 Day",
     "boat": "Coral Sea",
     "landing": "Santa Barbara Landing",
-    "trips": 17,
-    "anglers": 398,
-    "fish": 4162,
-    "fpa": 10.46
+    "trips": 18,
+    "anglers": 423,
+    "fish": 4421,
+    "fpa": 10.45
   },
   {
     "rank": 2,
@@ -896,10 +907,10 @@
     "trip_type": "3/4 Day",
     "boat": "Island Fox",
     "landing": "Channel Islands Sportfishing",
-    "trips": 8,
-    "anglers": 126,
-    "fish": 1774,
-    "fpa": 14.08
+    "trips": 9,
+    "anglers": 142,
+    "fish": 2094,
+    "fpa": 14.75
   },
   {
     "rank": 2,
@@ -940,10 +951,10 @@
     "trip_type": "Full Day",
     "boat": "Aloha Spirit",
     "landing": "Channel Islands Sportfishing",
-    "trips": 21,
-    "anglers": 534,
-    "fish": 5353,
-    "fpa": 10.02
+    "trips": 22,
+    "anglers": 554,
+    "fish": 5462,
+    "fpa": 9.86
   },
   {
     "rank": 4,
