@@ -7,11 +7,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Fish%20Emeryville",
     "booking_url": "",
-    "trips": 511,
+    "trips": 514,
     "boats": 13,
-    "anglers": 7625,
-    "fish": 59182,
-    "fpa": 7.76
+    "anglers": 7671,
+    "fish": 59593,
+    "fpa": 7.77
   },
   {
     "landing": "Morro Bay Landing",
@@ -42,6 +42,20 @@
     "fpa": 0.3
   },
   {
+    "landing": "Long Beach Sportfishing",
+    "region": "Los Angeles County",
+    "phone": "(562) 432-8993",
+    "website": "https://www.longbeachsportfishing.org",
+    "address": "555 Pico Ave, Long Beach, CA 90802",
+    "google_maps_link": "https://www.google.com/maps/search/?api=1&query=555%20Pico%20Ave%2C%20Long%20Beach%2C%20CA%2090802",
+    "booking_url": "https://www.longbeachsportfishing.org",
+    "trips": 138,
+    "boats": 4,
+    "anglers": 4619,
+    "fish": 42727,
+    "fpa": 9.25
+  },
+  {
     "landing": "22nd Street Landing",
     "region": "Los Angeles County",
     "phone": "(310) 832-8304",
@@ -56,20 +70,6 @@
     "fpa": 4.7
   },
   {
-    "landing": "Long Beach Sportfishing",
-    "region": "Los Angeles County",
-    "phone": "(562) 432-8993",
-    "website": "https://www.longbeachsportfishing.org",
-    "address": "555 Pico Ave, Long Beach, CA 90802",
-    "google_maps_link": "https://www.google.com/maps/search/?api=1&query=555%20Pico%20Ave%2C%20Long%20Beach%2C%20CA%2090802",
-    "booking_url": "https://www.longbeachsportfishing.org",
-    "trips": 136,
-    "boats": 4,
-    "anglers": 4553,
-    "fish": 41895,
-    "fpa": 9.2
-  },
-  {
     "landing": "Marina Del Rey Sportfishing",
     "region": "Los Angeles County",
     "phone": "(310) 822-3625",
@@ -77,10 +77,10 @@
     "address": "13759 Fiji Way, Marina Del Rey, CA 90292",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=13759%20Fiji%20Way%2C%20Marina%20Del%20Rey%2C%20CA%2090292",
     "booking_url": "https://mdrsf.com",
-    "trips": 321,
+    "trips": 322,
     "boats": 3,
-    "anglers": 14676,
-    "fish": 37450,
+    "anglers": 14713,
+    "fish": 37535,
     "fpa": 2.55
   },
   {
@@ -203,11 +203,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Happy%20Hooker%20Sportfishing",
     "booking_url": "",
-    "trips": 32,
+    "trips": 33,
     "boats": 2,
-    "anglers": 606,
-    "fish": 4906,
-    "fpa": 8.1
+    "anglers": 621,
+    "fish": 5059,
+    "fpa": 8.15
   },
   {
     "landing": "Big Cs Charters",
@@ -329,11 +329,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=Argo%20Sportfishing",
     "booking_url": "",
-    "trips": 29,
+    "trips": 30,
     "boats": 1,
-    "anglers": 137,
+    "anglers": 141,
     "fish": 144,
-    "fpa": 1.05
+    "fpa": 1.02
   },
   {
     "landing": "Barbarossa Fishing",
@@ -427,11 +427,11 @@
     "address": "34675 Golden Lantern, Dana Point, CA 92629",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=34675%20Golden%20Lantern%2C%20Dana%20Point%2C%20CA%2092629",
     "booking_url": "https://www.danawharf.com",
-    "trips": 602,
+    "trips": 607,
     "boats": 10,
-    "anglers": 15268,
-    "fish": 62033,
-    "fpa": 4.06
+    "anglers": 15364,
+    "fish": 62616,
+    "fpa": 4.08
   },
   {
     "landing": "Davey's Locker",
@@ -441,11 +441,11 @@
     "address": "400 Main St, Newport Beach, CA 92661",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=400%20Main%20St%2C%20Newport%20Beach%2C%20CA%2092661",
     "booking_url": "https://www.daveyslocker.com",
-    "trips": 355,
+    "trips": 356,
     "boats": 3,
-    "anglers": 12075,
-    "fish": 40383,
-    "fpa": 3.34
+    "anglers": 12096,
+    "fish": 40598,
+    "fpa": 3.36
   },
   {
     "landing": "Newport Landing",
@@ -469,11 +469,11 @@
     "address": "1717 Quivira Rd, San Diego, CA 92109",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=1717%20Quivira%20Rd%2C%20San%20Diego%2C%20CA%2092109",
     "booking_url": "https://www.seaforthlanding.com",
-    "trips": 427,
+    "trips": 431,
     "boats": 13,
-    "anglers": 12904,
-    "fish": 34618,
-    "fpa": 2.68
+    "anglers": 13011,
+    "fish": 34764,
+    "fpa": 2.67
   },
   {
     "landing": "H&M Landing",
@@ -511,11 +511,11 @@
     "address": "2838 Garrison St, San Diego, CA 92106",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=2838%20Garrison%20St%2C%20San%20Diego%2C%20CA%2092106",
     "booking_url": "https://www.fishermanslanding.com",
-    "trips": 236,
+    "trips": 237,
     "boats": 12,
-    "anglers": 6060,
-    "fish": 18213,
-    "fpa": 3.01
+    "anglers": 6105,
+    "fish": 18237,
+    "fpa": 2.99
   },
   {
     "landing": "Point Loma Sportfishing",
@@ -553,11 +553,11 @@
     "address": "",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=California%20Dawn%20Sportfishing",
     "booking_url": "",
-    "trips": 137,
+    "trips": 139,
     "boats": 3,
-    "anglers": 2715,
-    "fish": 18680,
-    "fpa": 6.88
+    "anglers": 2758,
+    "fish": 19113,
+    "fpa": 6.93
   },
   {
     "landing": "Lovely Martha Sportfishing",
@@ -637,10 +637,10 @@
     "address": "301 W Cabrillo Blvd, Santa Barbara, CA 93101",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=301%20W%20Cabrillo%20Blvd%2C%20Santa%20Barbara%2C%20CA%2093101",
     "booking_url": "https://sblanding.com",
-    "trips": 159,
+    "trips": 160,
     "boats": 2,
-    "anglers": 3530,
-    "fish": 38622,
+    "anglers": 3555,
+    "fish": 38907,
     "fpa": 10.94
   },
   {
@@ -665,11 +665,11 @@
     "address": "4151 Victoria Ave, Oxnard, CA 93035",
     "google_maps_link": "https://www.google.com/maps/search/?api=1&query=4151%20Victoria%20Ave%2C%20Oxnard%2C%20CA%2093035",
     "booking_url": "https://www.channelislandssportfishing.com",
-    "trips": 566,
+    "trips": 567,
     "boats": 12,
-    "anglers": 12532,
-    "fish": 94922,
-    "fpa": 7.57
+    "anglers": 12544,
+    "fish": 95126,
+    "fpa": 7.58
   },
   {
     "landing": "Hooks Landing",
