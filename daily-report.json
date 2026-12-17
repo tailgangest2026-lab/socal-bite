@@ -3,6 +3,26 @@
     "trip_date": "2026-12-16",
     "region": "Alameda County",
     "landing": "Fish Emeryville",
+    "boat": "New Huck Finn",
+    "trip_type": "Full Day",
+    "anglers": 25,
+    "fish_counts": "3 Lingcod, 250 Rockfish",
+    "total_fish": 253
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "Alameda County",
+    "landing": "Fish Emeryville",
+    "boat": "New Huck Finn",
+    "trip_type": "Full Day",
+    "anglers": 25,
+    "fish_counts": "3 Lingcod, 250 Rockfish, 2 Whitefish",
+    "total_fish": 255
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "Alameda County",
+    "landing": "Fish Emeryville",
     "boat": "Oakland Anglers II",
     "trip_type": "Full Day",
     "anglers": 16,
@@ -63,11 +83,41 @@
     "trip_date": "2026-12-16",
     "region": "Los Angeles County",
     "landing": "Marina Del Rey Sportfishing",
+    "boat": "Betty-O",
+    "trip_type": "3/4 Day",
+    "anglers": 12,
+    "fish_counts": "1 Bonito, 14 Calico Bass, 7 Sand Bass, 1 Yellowtail",
+    "total_fish": 23
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "Los Angeles County",
+    "landing": "Marina Del Rey Sportfishing",
     "boat": "New Del Mar",
     "trip_type": "1/2 Day AM",
     "anglers": 37,
     "fish_counts": "18 Calico Bass, 52 Sand Bass, 12 Sculpin, 2 Sheephead, 1 Yellowtail",
     "total_fish": 85
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "Los Angeles County",
+    "landing": "Marina Del Rey Sportfishing",
+    "boat": "New Del Mar",
+    "trip_type": "3/4 Day",
+    "anglers": 35,
+    "fish_counts": "14 Calico Bass, 1 Halibut, 39 Sand Bass, 61 Sculpin, 17 Sheephead, 15 Whitefish",
+    "total_fish": 147
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "Los Angeles County",
+    "landing": "Marina Del Rey Sportfishing",
+    "boat": "Spitfire",
+    "trip_type": "3/4 Day",
+    "anglers": 10,
+    "fish_counts": "20 Bonito, 15 Calico Bass, 11 Sand Bass",
+    "total_fish": 46
   },
   {
     "trip_date": "2026-12-16",
@@ -78,6 +128,16 @@
     "anglers": 4,
     "fish_counts": "",
     "total_fish": 0
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "NorCal",
+    "landing": "Chris' Fishing Trips",
+    "boat": "Check Mate",
+    "trip_type": "Full Day",
+    "anglers": 10,
+    "fish_counts": "100 Rockfish",
+    "total_fish": 100
   },
   {
     "trip_date": "2026-12-16",
@@ -103,11 +163,31 @@
     "trip_date": "2026-12-16",
     "region": "Orange County",
     "landing": "Dana Wharf Sportfishing",
+    "boat": "Clemente",
+    "trip_type": "1/2 Day AM",
+    "anglers": 27,
+    "fish_counts": "1 Bonito, 20 Calico Bass, 100 Calico Bass Released, 4 Sand Bass, 12 Sheephead",
+    "total_fish": 137
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "Orange County",
+    "landing": "Dana Wharf Sportfishing",
     "boat": "Sum Fun",
     "trip_type": "3/4 Day",
     "anglers": 23,
     "fish_counts": "161 Rockfish",
     "total_fish": 161
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "Orange County",
+    "landing": "Dana Wharf Sportfishing",
+    "boat": "Sum Fun",
+    "trip_type": "3/4 Day",
+    "anglers": 20,
+    "fish_counts": "95 Rockfish, 2 Sculpin, 6 Whitefish",
+    "total_fish": 103
   },
   {
     "trip_date": "2026-12-16",
@@ -122,12 +202,62 @@
   {
     "trip_date": "2026-12-16",
     "region": "San Diego County",
+    "landing": "Fisherman's Landing",
+    "boat": "Dolphin",
+    "trip_type": "3/4 Day",
+    "anglers": 39,
+    "fish_counts": "2 Yellowfin Tuna",
+    "total_fish": 2
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "San Diego County",
+    "landing": "Fisherman's Landing",
+    "boat": "Tradition",
+    "trip_type": "1/2 Day Twilight",
+    "anglers": 9,
+    "fish_counts": "",
+    "total_fish": 0
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "San Diego County",
+    "landing": "Oceanside Sea Center",
+    "boat": "Chubasco II",
+    "trip_type": "1/2 Day AM",
+    "anglers": 11,
+    "fish_counts": "15 Bonito, 4 Sand Bass, 15 Whitefish, 1 Yellowtail",
+    "total_fish": 35
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "San Diego County",
     "landing": "Seaforth Sportfishing",
     "boat": "New Seaforth",
     "trip_type": "1/2 Day AM",
     "anglers": 7,
     "fish_counts": "2 Bonito, 3 Calico Bass, 2 Sand Bass, 1 Sculpin, 1 Sheephead, 4 Yellowtail",
     "total_fish": 13
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "San Diego County",
+    "landing": "Seaforth Sportfishing",
+    "boat": "San Diego",
+    "trip_type": "Full Day",
+    "anglers": 37,
+    "fish_counts": "186 Yellowfin Tuna",
+    "total_fish": 186
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "San Diego County",
+    "landing": "Seaforth Sportfishing",
+    "boat": "Sea Watch",
+    "trip_type": "3/4 Day",
+    "anglers": 35,
+    "fish_counts": "42 Yellowfin Tuna",
+    "total_fish": 42
   },
   {
     "trip_date": "2026-12-16",
@@ -143,11 +273,31 @@
     "trip_date": "2026-12-16",
     "region": "San Francisco Bay",
     "landing": "California Dawn Sportfishing",
+    "boat": "California Dawn II",
+    "trip_type": "Full Day",
+    "anglers": 22,
+    "fish_counts": "2 Lingcod, 220 Rockfish",
+    "total_fish": 222
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "San Francisco Bay",
+    "landing": "California Dawn Sportfishing",
     "boat": "New California Dawn",
     "trip_type": "Full Day",
     "anglers": 15,
     "fish_counts": "150 Rockfish",
     "total_fish": 150
+  },
+  {
+    "trip_date": "2026-12-16",
+    "region": "San Francisco Bay",
+    "landing": "California Dawn Sportfishing",
+    "boat": "New California Dawn",
+    "trip_type": "Full Day",
+    "anglers": 15,
+    "fish_counts": "1 Lingcod, 150 Rockfish",
+    "total_fish": 151
   },
   {
     "trip_date": "2026-12-16",
