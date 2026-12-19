@@ -148,10 +148,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "New Del Mar",
     "landing": "Marina Del Rey Sportfishing",
-    "trips": 10,
-    "anglers": 492,
-    "fish": 1210,
-    "fpa": 2.46
+    "trips": 11,
+    "anglers": 537,
+    "fish": 1358,
+    "fpa": 2.53
   },
   {
     "rank": 1,
@@ -203,10 +203,10 @@
     "trip_type": "3/4 Day",
     "boat": "Spitfire",
     "landing": "Marina Del Rey Sportfishing",
-    "trips": 24,
-    "anglers": 550,
-    "fish": 1520,
-    "fpa": 2.76
+    "trips": 25,
+    "anglers": 570,
+    "fish": 1555,
+    "fpa": 2.73
   },
   {
     "rank": 3,
@@ -269,10 +269,21 @@
     "trip_type": "Overnight",
     "boat": "Eldorado",
     "landing": "Long Beach Sportfishing",
-    "trips": 20,
-    "anglers": 662,
-    "fish": 8968,
-    "fpa": 13.55
+    "trips": 21,
+    "anglers": 696,
+    "fish": 9461,
+    "fpa": 13.59
+  },
+  {
+    "rank": 1,
+    "region": "Monterey County",
+    "trip_type": "1/2 Day AM",
+    "boat": "New Horizon",
+    "landing": "J&M Sportfishing",
+    "trips": 5,
+    "anglers": 51,
+    "fish": 570,
+    "fpa": 11.18
   },
   {
     "rank": 1,
@@ -300,26 +311,37 @@
     "rank": 2,
     "region": "NorCal",
     "trip_type": "Full Day",
-    "boat": "Outer Limits (Sausalito, CA)",
-    "landing": "Big Cs Charters",
-    "trips": 12,
-    "anglers": 246,
-    "fish": 2384,
-    "fpa": 9.69
+    "boat": "Bass-Tub",
+    "landing": "Bass Tub Sportfishing",
+    "trips": 5,
+    "anglers": 92,
+    "fish": 921,
+    "fpa": 10.01
   },
   {
     "rank": 3,
     "region": "NorCal",
     "trip_type": "Full Day",
-    "boat": "Check Mate",
-    "landing": "Chris' Fishing Trips",
-    "trips": 19,
-    "anglers": 314,
-    "fish": 2990,
-    "fpa": 9.52
+    "boat": "Outer Limits (Sausalito, CA)",
+    "landing": "Big Cs Charters",
+    "trips": 13,
+    "anglers": 259,
+    "fish": 2514,
+    "fpa": 9.71
   },
   {
     "rank": 4,
+    "region": "NorCal",
+    "trip_type": "Full Day",
+    "boat": "Check Mate",
+    "landing": "Chris' Fishing Trips",
+    "trips": 20,
+    "anglers": 326,
+    "fish": 3114,
+    "fpa": 9.55
+  },
+  {
+    "rank": 5,
     "region": "NorCal",
     "trip_type": "Full Day",
     "boat": "Surf Scooter",
@@ -330,7 +352,7 @@
     "fpa": 9.51
   },
   {
-    "rank": 5,
+    "rank": 6,
     "region": "NorCal",
     "trip_type": "Full Day",
     "boat": "Happy Hooker",
@@ -341,7 +363,7 @@
     "fpa": 8.5
   },
   {
-    "rank": 6,
+    "rank": 7,
     "region": "NorCal",
     "trip_type": "Full Day",
     "boat": "Queen of Hearts",
@@ -533,10 +555,10 @@
     "trip_type": "1/2 Day PM",
     "boat": "New Seaforth",
     "landing": "Seaforth Sportfishing",
-    "trips": 15,
-    "anglers": 445,
-    "fish": 564,
-    "fpa": 1.27
+    "trips": 16,
+    "anglers": 454,
+    "fish": 613,
+    "fpa": 1.35
   },
   {
     "rank": 3,
@@ -566,10 +588,10 @@
     "trip_type": "3/4 Day",
     "boat": "Chubasco II",
     "landing": "Oceanside Sea Center",
-    "trips": 11,
-    "anglers": 242,
-    "fish": 1892,
-    "fpa": 7.82
+    "trips": 12,
+    "anglers": 263,
+    "fish": 2008,
+    "fpa": 7.63
   },
   {
     "rank": 2,
@@ -665,9 +687,9 @@
     "trip_type": "Full Day",
     "boat": "California Dawn II",
     "landing": "California Dawn Sportfishing",
-    "trips": 33,
-    "anglers": 742,
-    "fish": 7358,
+    "trips": 34,
+    "anglers": 770,
+    "fish": 7638,
     "fpa": 9.92
   },
   {
@@ -764,10 +786,10 @@
     "trip_type": "3/4 Day",
     "boat": "Island Fox",
     "landing": "Channel Islands Sportfishing",
-    "trips": 9,
-    "anglers": 157,
-    "fish": 2344,
-    "fpa": 14.93
+    "trips": 10,
+    "anglers": 167,
+    "fish": 2516,
+    "fpa": 15.07
   },
   {
     "rank": 2,
@@ -795,23 +817,23 @@
     "rank": 2,
     "region": "Ventura County",
     "trip_type": "Full Day",
-    "boat": "Aloha Spirit",
+    "boat": "Island Tak",
     "landing": "Channel Islands Sportfishing",
-    "trips": 21,
-    "anglers": 453,
-    "fish": 4673,
-    "fpa": 10.32
+    "trips": 7,
+    "anglers": 68,
+    "fish": 722,
+    "fpa": 10.62
   },
   {
     "rank": 3,
     "region": "Ventura County",
     "trip_type": "Full Day",
-    "boat": "Island Tak",
+    "boat": "Aloha Spirit",
     "landing": "Channel Islands Sportfishing",
-    "trips": 6,
-    "anglers": 58,
-    "fish": 590,
-    "fpa": 10.17
+    "trips": 22,
+    "anglers": 473,
+    "fish": 4888,
+    "fpa": 10.33
   },
   {
     "rank": 1,
