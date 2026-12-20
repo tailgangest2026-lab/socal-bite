@@ -75,10 +75,10 @@
     "rank": 1,
     "region": "Los Angeles County",
     "trip_type": "Overnight",
-    "trips": 94,
-    "anglers": 2692,
-    "fish": 33185,
-    "fpa": 12.33
+    "trips": 96,
+    "anglers": 2762,
+    "fish": 34357,
+    "fpa": 12.44
   },
   {
     "rank": 2,
@@ -156,10 +156,10 @@
     "rank": 10,
     "region": "Los Angeles County",
     "trip_type": "1/2 Day Twilight",
-    "trips": 112,
-    "anglers": 1306,
+    "trips": 113,
+    "anglers": 1316,
     "fish": 1161,
-    "fpa": 0.89
+    "fpa": 0.88
   },
   {
     "rank": 1,
@@ -255,13 +255,22 @@
     "rank": 5,
     "region": "Orange County",
     "trip_type": "1/2 Day AM",
-    "trips": 272,
-    "anglers": 7566,
-    "fish": 30539,
-    "fpa": 4.04
+    "trips": 273,
+    "anglers": 7594,
+    "fish": 30750,
+    "fpa": 4.05
   },
   {
     "rank": 6,
+    "region": "Orange County",
+    "trip_type": "1/2 Day PM",
+    "trips": 134,
+    "anglers": 4297,
+    "fish": 15299,
+    "fpa": 3.56
+  },
+  {
+    "rank": 7,
     "region": "Orange County",
     "trip_type": "1/2 Day Twilight",
     "trips": 27,
@@ -270,21 +279,12 @@
     "fpa": 3.54
   },
   {
-    "rank": 7,
-    "region": "Orange County",
-    "trip_type": "1/2 Day PM",
-    "trips": 132,
-    "anglers": 4248,
-    "fish": 15047,
-    "fpa": 3.54
-  },
-  {
     "rank": 8,
     "region": "Orange County",
     "trip_type": "3/4 Day",
-    "trips": 399,
-    "anglers": 12896,
-    "fish": 42764,
+    "trips": 400,
+    "anglers": 12928,
+    "fish": 42962,
     "fpa": 3.32
   },
   {
@@ -318,10 +318,10 @@
     "rank": 4,
     "region": "San Diego County",
     "trip_type": "3/4 Day",
-    "trips": 180,
-    "anglers": 4441,
-    "fish": 18931,
-    "fpa": 4.26
+    "trips": 184,
+    "anglers": 4576,
+    "fish": 19043,
+    "fpa": 4.16
   },
   {
     "rank": 5,
@@ -354,10 +354,10 @@
     "rank": 8,
     "region": "San Diego County",
     "trip_type": "Full Day Offshore",
-    "trips": 144,
-    "anglers": 3964,
-    "fish": 10515,
-    "fpa": 2.65
+    "trips": 147,
+    "anglers": 4052,
+    "fish": 10683,
+    "fpa": 2.64
   },
   {
     "rank": 9,
@@ -381,10 +381,10 @@
     "rank": 11,
     "region": "San Diego County",
     "trip_type": "1/2 Day PM",
-    "trips": 158,
-    "anglers": 5538,
-    "fish": 11439,
-    "fpa": 2.07
+    "trips": 159,
+    "anglers": 5570,
+    "fish": 11496,
+    "fpa": 2.06
   },
   {
     "rank": 12,
@@ -399,10 +399,10 @@
     "rank": 1,
     "region": "San Francisco Bay",
     "trip_type": "Full Day",
-    "trips": 314,
-    "anglers": 4915,
-    "fish": 30357,
-    "fpa": 6.18
+    "trips": 315,
+    "anglers": 4933,
+    "fish": 30538,
+    "fpa": 6.19
   },
   {
     "rank": 2,
@@ -534,10 +534,10 @@
     "rank": 2,
     "region": "Ventura County",
     "trip_type": "3/4 Day",
-    "trips": 144,
-    "anglers": 3302,
-    "fish": 26674,
-    "fpa": 8.08
+    "trips": 145,
+    "anglers": 3333,
+    "fish": 27168,
+    "fpa": 8.15
   },
   {
     "rank": 3,
@@ -552,19 +552,19 @@
     "rank": 4,
     "region": "Ventura County",
     "trip_type": "Full Day",
-    "trips": 239,
-    "anglers": 3988,
-    "fish": 28392,
-    "fpa": 7.12
+    "trips": 240,
+    "anglers": 4008,
+    "fish": 28606,
+    "fpa": 7.14
   },
   {
     "rank": 5,
     "region": "Ventura County",
     "trip_type": "1/2 Day Twilight",
-    "trips": 8,
-    "anglers": 272,
-    "fish": 1654,
-    "fpa": 6.08
+    "trips": 9,
+    "anglers": 311,
+    "fish": 2176,
+    "fpa": 7
   },
   {
     "rank": 6,
