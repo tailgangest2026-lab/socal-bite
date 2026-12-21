@@ -522,13 +522,24 @@
     "trip_type": "1/2 Day AM",
     "boat": "Dolphin",
     "landing": "Fisherman's Landing",
-    "trips": 9,
-    "anglers": 372,
-    "fish": 612,
-    "fpa": 1.65
+    "trips": 10,
+    "anglers": 425,
+    "fish": 708,
+    "fpa": 1.67
   },
   {
     "rank": 4,
+    "region": "San Diego County",
+    "trip_type": "1/2 Day AM",
+    "boat": "New Seaforth",
+    "landing": "Seaforth Sportfishing",
+    "trips": 20,
+    "anglers": 658,
+    "fish": 782,
+    "fpa": 1.19
+  },
+  {
+    "rank": 5,
     "region": "San Diego County",
     "trip_type": "1/2 Day AM",
     "boat": "Premier",
@@ -537,17 +548,6 @@
     "anglers": 501,
     "fish": 592,
     "fpa": 1.18
-  },
-  {
-    "rank": 5,
-    "region": "San Diego County",
-    "trip_type": "1/2 Day AM",
-    "boat": "New Seaforth",
-    "landing": "Seaforth Sportfishing",
-    "trips": 19,
-    "anglers": 630,
-    "fish": 737,
-    "fpa": 1.17
   },
   {
     "rank": 6,

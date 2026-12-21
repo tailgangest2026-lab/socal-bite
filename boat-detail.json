@@ -1164,25 +1164,13 @@
     "top_species_3": "Bluefin Tuna"
   },
   {
-    "boat": "Producer",
-    "landing": "H&M Landing",
-    "region": "San Diego County",
-    "trips": 27,
-    "anglers": 662,
-    "fish": 2976,
-    "fpa": 4.5,
-    "top_species_1": "Yellowfin Tuna",
-    "top_species_2": "Yellowtail",
-    "top_species_3": "Whitefish"
-  },
-  {
     "boat": "Sea Adventure 80",
     "landing": "H&M Landing",
     "region": "San Diego County",
-    "trips": 12,
-    "anglers": 298,
-    "fish": 1330,
-    "fpa": 4.46,
+    "trips": 13,
+    "anglers": 328,
+    "fish": 1490,
+    "fpa": 4.54,
     "top_species_1": "Yellowfin Tuna",
     "top_species_2": "Yellowtail",
     "top_species_3": "Bonito"
@@ -1198,6 +1186,18 @@
     "top_species_1": "Calico Bass Released",
     "top_species_2": "Bonito",
     "top_species_3": "Calico Bass"
+  },
+  {
+    "boat": "Producer",
+    "landing": "H&M Landing",
+    "region": "San Diego County",
+    "trips": 28,
+    "anglers": 692,
+    "fish": 2976,
+    "fpa": 4.3,
+    "top_species_1": "Yellowfin Tuna",
+    "top_species_2": "Yellowtail",
+    "top_species_3": "Whitefish"
   },
   {
     "boat": "Voyager",
@@ -1383,10 +1383,10 @@
     "boat": "Dolphin",
     "landing": "Fisherman's Landing",
     "region": "San Diego County",
-    "trips": 93,
-    "anglers": 3423,
-    "fish": 10619,
-    "fpa": 3.1,
+    "trips": 94,
+    "anglers": 3476,
+    "fish": 10715,
+    "fpa": 3.08,
     "top_species_1": "Calico Bass",
     "top_species_2": "Calico Bass Released",
     "top_species_3": "Bonito"
@@ -1563,9 +1563,9 @@
     "boat": "New Seaforth",
     "landing": "Seaforth Sportfishing",
     "region": "San Diego County",
-    "trips": 145,
-    "anglers": 5726,
-    "fish": 10865,
+    "trips": 146,
+    "anglers": 5754,
+    "fish": 10910,
     "fpa": 1.9,
     "top_species_1": "Calico Bass Released",
     "top_species_2": "Calico Bass",
@@ -1584,18 +1584,6 @@
     "top_species_3": "Bonito"
   },
   {
-    "boat": "Constitution",
-    "landing": "Fisherman's Landing",
-    "region": "San Diego County",
-    "trips": 8,
-    "anglers": 163,
-    "fish": 279,
-    "fpa": 1.71,
-    "top_species_1": "Yellowfin Tuna",
-    "top_species_2": "Whitefish",
-    "top_species_3": "Rockfish"
-  },
-  {
     "boat": "Ocean Odyssey",
     "landing": "H&M Landing",
     "region": "San Diego County",
@@ -1606,6 +1594,18 @@
     "top_species_1": "Yellowfin Tuna",
     "top_species_2": "Yellowtail",
     "top_species_3": ""
+  },
+  {
+    "boat": "Constitution",
+    "landing": "Fisherman's Landing",
+    "region": "San Diego County",
+    "trips": 9,
+    "anglers": 184,
+    "fish": 282,
+    "fpa": 1.53,
+    "top_species_1": "Yellowfin Tuna",
+    "top_species_2": "Whitefish",
+    "top_species_3": "Rockfish"
   },
   {
     "boat": "Poseidon",
