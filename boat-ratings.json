@@ -82,10 +82,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "Avenger",
     "landing": "Morro Bay Landing",
-    "trips": 12,
-    "anglers": 258,
-    "fish": 1796,
-    "fpa": 6.96
+    "trips": 13,
+    "anglers": 269,
+    "fish": 1907,
+    "fpa": 7.09
   },
   {
     "rank": 2,
@@ -115,10 +115,10 @@
     "trip_type": "Full Day",
     "boat": "Endeavor (MB)",
     "landing": "Morro Bay Landing",
-    "trips": 10,
-    "anglers": 192,
-    "fish": 1318,
-    "fpa": 6.86
+    "trips": 11,
+    "anglers": 215,
+    "fish": 1528,
+    "fpa": 7.11
   },
   {
     "rank": 1,
@@ -137,10 +137,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "Redondo Special",
     "landing": "Redondo Beach Sportfishing",
-    "trips": 16,
-    "anglers": 534,
-    "fish": 2046,
-    "fpa": 3.83
+    "trips": 17,
+    "anglers": 572,
+    "fish": 2202,
+    "fpa": 3.85
   },
   {
     "rank": 3,
@@ -148,13 +148,24 @@
     "trip_type": "1/2 Day AM",
     "boat": "New Del Mar",
     "landing": "Marina Del Rey Sportfishing",
-    "trips": 12,
-    "anglers": 582,
-    "fish": 1506,
-    "fpa": 2.59
+    "trips": 13,
+    "anglers": 652,
+    "fish": 1685,
+    "fpa": 2.58
   },
   {
     "rank": 1,
+    "region": "Los Angeles County",
+    "trip_type": "1/2 Day Twilight",
+    "boat": "Gail Force",
+    "landing": "LA Waterfront Cruises and Sportfishing",
+    "trips": 25,
+    "anglers": 242,
+    "fish": 0,
+    "fpa": 0
+  },
+  {
+    "rank": 2,
     "region": "Los Angeles County",
     "trip_type": "1/2 Day Twilight",
     "boat": "Triton",
@@ -165,24 +176,13 @@
     "fpa": 0
   },
   {
-    "rank": 2,
-    "region": "Los Angeles County",
-    "trip_type": "1/2 Day Twilight",
-    "boat": "Gail Force",
-    "landing": "LA Waterfront Cruises and Sportfishing",
-    "trips": 24,
-    "anglers": 232,
-    "fish": 0,
-    "fpa": 0
-  },
-  {
     "rank": 3,
     "region": "Los Angeles County",
     "trip_type": "1/2 Day Twilight",
     "boat": "Sport King",
     "landing": "LA Waterfront Cruises and Sportfishing",
-    "trips": 12,
-    "anglers": 122,
+    "trips": 13,
+    "anglers": 132,
     "fish": 0,
     "fpa": 0
   },
@@ -192,24 +192,13 @@
     "trip_type": "3/4 Day",
     "boat": "Victory",
     "landing": "Long Beach Sportfishing",
-    "trips": 20,
-    "anglers": 756,
-    "fish": 5786,
-    "fpa": 7.65
+    "trips": 21,
+    "anglers": 783,
+    "fish": 6001,
+    "fpa": 7.66
   },
   {
     "rank": 2,
-    "region": "Los Angeles County",
-    "trip_type": "3/4 Day",
-    "boat": "Spitfire",
-    "landing": "Marina Del Rey Sportfishing",
-    "trips": 26,
-    "anglers": 590,
-    "fish": 1590,
-    "fpa": 2.69
-  },
-  {
-    "rank": 3,
     "region": "Los Angeles County",
     "trip_type": "3/4 Day",
     "boat": "Betty-O",
@@ -218,6 +207,17 @@
     "anglers": 268,
     "fish": 707,
     "fpa": 2.64
+  },
+  {
+    "rank": 3,
+    "region": "Los Angeles County",
+    "trip_type": "3/4 Day",
+    "boat": "Spitfire",
+    "landing": "Marina Del Rey Sportfishing",
+    "trips": 28,
+    "anglers": 652,
+    "fish": 1715,
+    "fpa": 2.63
   },
   {
     "rank": 4,
@@ -313,10 +313,10 @@
     "trip_type": "Full Day",
     "boat": "Caroline",
     "landing": "Chris' Fishing Trips",
-    "trips": 9,
-    "anglers": 133,
-    "fish": 1362,
-    "fpa": 10.24
+    "trips": 10,
+    "anglers": 150,
+    "fish": 1555,
+    "fpa": 10.37
   },
   {
     "rank": 2,
@@ -346,10 +346,10 @@
     "trip_type": "Full Day",
     "boat": "Check Mate",
     "landing": "Chris' Fishing Trips",
-    "trips": 23,
-    "anglers": 370,
-    "fish": 3560,
-    "fpa": 9.62
+    "trips": 24,
+    "anglers": 389,
+    "fish": 3751,
+    "fpa": 9.64
   },
   {
     "rank": 5,
@@ -357,10 +357,10 @@
     "trip_type": "Full Day",
     "boat": "Surf Scooter",
     "landing": "Bodega Bay Sportfishing Center",
-    "trips": 24,
-    "anglers": 441,
-    "fish": 4214,
-    "fpa": 9.56
+    "trips": 25,
+    "anglers": 460,
+    "fish": 4276,
+    "fpa": 9.3
   },
   {
     "rank": 6,
@@ -385,6 +385,17 @@
     "fpa": 6.15
   },
   {
+    "rank": 8,
+    "region": "NorCal",
+    "trip_type": "Full Day",
+    "boat": "Argo",
+    "landing": "Argo Sportfishing",
+    "trips": 5,
+    "anglers": 25,
+    "fish": 0,
+    "fpa": 0
+  },
+  {
     "rank": 1,
     "region": "Orange County",
     "trip_type": "1/2 Day AM",
@@ -401,10 +412,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "Clemente",
     "landing": "Dana Wharf Sportfishing",
-    "trips": 22,
-    "anglers": 668,
-    "fish": 3720,
-    "fpa": 5.57
+    "trips": 23,
+    "anglers": 710,
+    "fish": 3855,
+    "fpa": 5.43
   },
   {
     "rank": 3,
@@ -445,10 +456,10 @@
     "trip_type": "1/2 Day PM",
     "boat": "Clemente",
     "landing": "Dana Wharf Sportfishing",
-    "trips": 6,
-    "anglers": 222,
-    "fish": 988,
-    "fpa": 4.45
+    "trips": 7,
+    "anglers": 252,
+    "fish": 1201,
+    "fpa": 4.77
   },
   {
     "rank": 3,
@@ -478,10 +489,10 @@
     "trip_type": "3/4 Day",
     "boat": "Sum Fun",
     "landing": "Dana Wharf Sportfishing",
-    "trips": 35,
-    "anglers": 928,
-    "fish": 5556,
-    "fpa": 5.99
+    "trips": 36,
+    "anglers": 951,
+    "fish": 5742,
+    "fpa": 6.04
   },
   {
     "rank": 3,
@@ -520,6 +531,17 @@
     "rank": 3,
     "region": "San Diego County",
     "trip_type": "1/2 Day AM",
+    "boat": "Blue Horizon",
+    "landing": "Oceanside Sea Center",
+    "trips": 5,
+    "anglers": 120,
+    "fish": 332,
+    "fpa": 2.77
+  },
+  {
+    "rank": 4,
+    "region": "San Diego County",
+    "trip_type": "1/2 Day AM",
     "boat": "Dolphin",
     "landing": "Fisherman's Landing",
     "trips": 10,
@@ -528,7 +550,7 @@
     "fpa": 1.67
   },
   {
-    "rank": 4,
+    "rank": 5,
     "region": "San Diego County",
     "trip_type": "1/2 Day AM",
     "boat": "New Seaforth",
@@ -539,7 +561,7 @@
     "fpa": 1.19
   },
   {
-    "rank": 5,
+    "rank": 6,
     "region": "San Diego County",
     "trip_type": "1/2 Day AM",
     "boat": "Premier",
@@ -550,7 +572,7 @@
     "fpa": 1.18
   },
   {
-    "rank": 6,
+    "rank": 7,
     "region": "San Diego County",
     "trip_type": "1/2 Day AM",
     "boat": "Daily Double",
@@ -610,10 +632,10 @@
     "trip_type": "3/4 Day",
     "boat": "Chubasco II",
     "landing": "Oceanside Sea Center",
-    "trips": 13,
-    "anglers": 287,
-    "fish": 2080,
-    "fpa": 7.25
+    "trips": 14,
+    "anglers": 311,
+    "fish": 2218,
+    "fpa": 7.13
   },
   {
     "rank": 2,
@@ -630,23 +652,23 @@
     "rank": 3,
     "region": "San Diego County",
     "trip_type": "3/4 Day",
+    "boat": "Sea Watch",
+    "landing": "Seaforth Sportfishing",
+    "trips": 18,
+    "anglers": 572,
+    "fish": 1064,
+    "fpa": 1.86
+  },
+  {
+    "rank": 4,
+    "region": "San Diego County",
+    "trip_type": "3/4 Day",
     "boat": "Dolphin",
     "landing": "Fisherman's Landing",
     "trips": 16,
     "anglers": 657,
     "fish": 1218,
     "fpa": 1.85
-  },
-  {
-    "rank": 4,
-    "region": "San Diego County",
-    "trip_type": "3/4 Day",
-    "boat": "Sea Watch",
-    "landing": "Seaforth Sportfishing",
-    "trips": 17,
-    "anglers": 540,
-    "fish": 966,
-    "fpa": 1.79
   },
   {
     "rank": 5,
@@ -665,10 +687,21 @@
     "trip_type": "Full Day",
     "boat": "San Diego",
     "landing": "Seaforth Sportfishing",
-    "trips": 8,
-    "anglers": 287,
-    "fish": 943,
-    "fpa": 3.29
+    "trips": 9,
+    "anglers": 323,
+    "fish": 1029,
+    "fpa": 3.19
+  },
+  {
+    "rank": 2,
+    "region": "San Diego County",
+    "trip_type": "Full Day",
+    "boat": "Malihini",
+    "landing": "H&M Landing",
+    "trips": 5,
+    "anglers": 124,
+    "fish": 344,
+    "fpa": 2.77
   },
   {
     "rank": 1,
@@ -797,10 +830,10 @@
     "trip_type": "1/2 Day AM",
     "boat": "Speed Twin",
     "landing": "Channel Islands Sportfishing",
-    "trips": 12,
-    "anglers": 444,
-    "fish": 5542,
-    "fpa": 12.48
+    "trips": 13,
+    "anglers": 458,
+    "fish": 5707,
+    "fpa": 12.46
   },
   {
     "rank": 1,
@@ -852,10 +885,10 @@
     "trip_type": "Full Day",
     "boat": "Aloha Spirit",
     "landing": "Channel Islands Sportfishing",
-    "trips": 25,
-    "anglers": 553,
-    "fish": 5513,
-    "fpa": 9.97
+    "trips": 26,
+    "anglers": 573,
+    "fish": 5678,
+    "fpa": 9.91
   },
   {
     "rank": 1,

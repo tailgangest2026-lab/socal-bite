@@ -33673,6 +33673,16 @@
     "year": 2026,
     "week": 51,
     "region": "Los Angeles County",
+    "species": "Barracuda",
+    "trips": 1,
+    "anglers": 70,
+    "fish": 1,
+    "fpa": 0.01
+  },
+  {
+    "year": 2026,
+    "week": 51,
+    "region": "Los Angeles County",
     "species": "Bluefin Tuna",
     "trips": 1,
     "anglers": 37,
@@ -33684,20 +33694,20 @@
     "week": 51,
     "region": "Los Angeles County",
     "species": "Bonito",
-    "trips": 35,
-    "anglers": 1169,
-    "fish": 613,
-    "fpa": 0.52
+    "trips": 37,
+    "anglers": 1260,
+    "fish": 630,
+    "fpa": 0.5
   },
   {
     "year": 2026,
     "week": 51,
     "region": "Los Angeles County",
     "species": "Calico Bass",
-    "trips": 57,
-    "anglers": 1828,
-    "fish": 960,
-    "fpa": 0.53
+    "trips": 60,
+    "anglers": 1960,
+    "fish": 1069,
+    "fpa": 0.55
   },
   {
     "year": 2026,
@@ -33714,9 +33724,9 @@
     "week": 51,
     "region": "Los Angeles County",
     "species": "Halibut",
-    "trips": 11,
-    "anglers": 240,
-    "fish": 13,
+    "trips": 12,
+    "anglers": 310,
+    "fish": 14,
     "fpa": 0.05
   },
   {
@@ -33734,50 +33744,50 @@
     "week": 51,
     "region": "Los Angeles County",
     "species": "Sand Bass",
-    "trips": 44,
-    "anglers": 1335,
-    "fish": 1032,
-    "fpa": 0.77
+    "trips": 47,
+    "anglers": 1467,
+    "fish": 1092,
+    "fpa": 0.74
   },
   {
     "year": 2026,
     "week": 51,
     "region": "Los Angeles County",
     "species": "Sculpin",
-    "trips": 30,
-    "anglers": 1075,
-    "fish": 512,
-    "fpa": 0.48
+    "trips": 32,
+    "anglers": 1166,
+    "fish": 583,
+    "fpa": 0.5
   },
   {
     "year": 2026,
     "week": 51,
     "region": "Los Angeles County",
     "species": "Sheephead",
-    "trips": 47,
-    "anglers": 1644,
-    "fish": 838,
-    "fpa": 0.51
+    "trips": 50,
+    "anglers": 1776,
+    "fish": 860,
+    "fpa": 0.48
   },
   {
     "year": 2026,
     "week": 51,
     "region": "Los Angeles County",
     "species": "Whitefish",
-    "trips": 42,
-    "anglers": 1389,
-    "fish": 5300,
-    "fpa": 3.82
+    "trips": 44,
+    "anglers": 1480,
+    "fish": 5321,
+    "fpa": 3.6
   },
   {
     "year": 2026,
     "week": 51,
     "region": "Los Angeles County",
     "species": "Yellowtail",
-    "trips": 34,
-    "anglers": 1067,
-    "fish": 187,
-    "fpa": 0.18
+    "trips": 35,
+    "anglers": 1088,
+    "fish": 189,
+    "fpa": 0.17
   },
   {
     "year": 2026,
@@ -34252,51 +34262,91 @@
   {
     "year": 2026,
     "week": 52,
+    "region": "Central California",
+    "species": "Bonito",
+    "trips": 1,
+    "anglers": 11,
+    "fish": 1,
+    "fpa": 0.09
+  },
+  {
+    "year": 2026,
+    "week": 52,
+    "region": "Central California",
+    "species": "Red Rockfish",
+    "trips": 2,
+    "anglers": 34,
+    "fish": 33,
+    "fpa": 0.97
+  },
+  {
+    "year": 2026,
+    "week": 52,
+    "region": "Central California",
+    "species": "Rockfish",
+    "trips": 2,
+    "anglers": 34,
+    "fish": 287,
+    "fpa": 8.44
+  },
+  {
+    "year": 2026,
+    "week": 52,
+    "region": "Los Angeles County",
+    "species": "Barracuda",
+    "trips": 1,
+    "anglers": 27,
+    "fish": 1,
+    "fpa": 0.04
+  },
+  {
+    "year": 2026,
+    "week": 52,
     "region": "Los Angeles County",
     "species": "Bonito",
-    "trips": 3,
-    "anglers": 103,
-    "fish": 83,
-    "fpa": 0.81
+    "trips": 4,
+    "anglers": 141,
+    "fish": 91,
+    "fpa": 0.65
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Los Angeles County",
     "species": "Calico Bass",
-    "trips": 4,
-    "anglers": 135,
-    "fish": 53,
-    "fpa": 0.39
+    "trips": 6,
+    "anglers": 200,
+    "fish": 101,
+    "fpa": 0.51
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Los Angeles County",
     "species": "Calico Bass Released",
-    "trips": 1,
-    "anglers": 33,
-    "fish": 100,
-    "fpa": 3.03
+    "trips": 2,
+    "anglers": 71,
+    "fish": 190,
+    "fpa": 2.68
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Los Angeles County",
     "species": "Rockfish",
-    "trips": 2,
-    "anglers": 70,
-    "fish": 472,
-    "fpa": 6.74
+    "trips": 3,
+    "anglers": 91,
+    "fish": 602,
+    "fpa": 6.62
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Los Angeles County",
     "species": "Sand Bass",
-    "trips": 2,
-    "anglers": 65,
-    "fish": 14,
+    "trips": 4,
+    "anglers": 130,
+    "fish": 28,
     "fpa": 0.22
   },
   {
@@ -34304,40 +34354,40 @@
     "week": 52,
     "region": "Los Angeles County",
     "species": "Sculpin",
-    "trips": 2,
-    "anglers": 67,
-    "fish": 13,
-    "fpa": 0.19
+    "trips": 3,
+    "anglers": 88,
+    "fish": 25,
+    "fpa": 0.28
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Los Angeles County",
     "species": "Sheephead",
-    "trips": 4,
-    "anglers": 135,
-    "fish": 123,
-    "fpa": 0.91
+    "trips": 7,
+    "anglers": 221,
+    "fish": 147,
+    "fpa": 0.67
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Los Angeles County",
     "species": "Whitefish",
-    "trips": 4,
-    "anglers": 135,
-    "fish": 574,
-    "fpa": 4.25
+    "trips": 7,
+    "anglers": 221,
+    "fish": 804,
+    "fpa": 3.64
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Los Angeles County",
     "species": "Yellowtail",
-    "trips": 3,
-    "anglers": 103,
-    "fish": 30,
-    "fpa": 0.29
+    "trips": 4,
+    "anglers": 124,
+    "fish": 33,
+    "fpa": 0.27
   },
   {
     "year": 2026,
@@ -34364,70 +34414,70 @@
     "week": 52,
     "region": "NorCal",
     "species": "Bonito",
-    "trips": 2,
-    "anglers": 30,
-    "fish": 3,
-    "fpa": 0.1
+    "trips": 4,
+    "anglers": 66,
+    "fish": 16,
+    "fpa": 0.24
   },
   {
     "year": 2026,
     "week": 52,
     "region": "NorCal",
     "species": "Lingcod",
-    "trips": 1,
-    "anglers": 15,
-    "fish": 1,
-    "fpa": 0.07
+    "trips": 2,
+    "anglers": 32,
+    "fish": 2,
+    "fpa": 0.06
   },
   {
     "year": 2026,
     "week": 52,
     "region": "NorCal",
     "species": "Rockfish",
-    "trips": 4,
-    "anglers": 64,
-    "fish": 640,
-    "fpa": 10
+    "trips": 7,
+    "anglers": 119,
+    "fish": 1072,
+    "fpa": 9.01
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Orange County",
     "species": "Barracuda",
-    "trips": 1,
-    "anglers": 28,
-    "fish": 1,
-    "fpa": 0.04
+    "trips": 2,
+    "anglers": 58,
+    "fish": 2,
+    "fpa": 0.03
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Orange County",
     "species": "Bonito",
-    "trips": 3,
-    "anglers": 99,
-    "fish": 9,
-    "fpa": 0.09
+    "trips": 5,
+    "anglers": 171,
+    "fish": 11,
+    "fpa": 0.06
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Orange County",
     "species": "Calico Bass",
-    "trips": 3,
-    "anglers": 77,
-    "fish": 15,
-    "fpa": 0.19
+    "trips": 6,
+    "anglers": 172,
+    "fish": 29,
+    "fpa": 0.17
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Orange County",
     "species": "Calico Bass Released",
-    "trips": 3,
-    "anglers": 77,
-    "fish": 405,
-    "fpa": 5.26
+    "trips": 6,
+    "anglers": 172,
+    "fish": 795,
+    "fpa": 4.62
   },
   {
     "year": 2026,
@@ -34454,40 +34504,40 @@
     "week": 52,
     "region": "Orange County",
     "species": "Sand Bass",
-    "trips": 4,
-    "anglers": 109,
-    "fish": 24,
-    "fpa": 0.22
+    "trips": 7,
+    "anglers": 204,
+    "fish": 40,
+    "fpa": 0.2
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Orange County",
     "species": "Sculpin",
-    "trips": 3,
-    "anglers": 91,
-    "fish": 123,
-    "fpa": 1.35
+    "trips": 4,
+    "anglers": 114,
+    "fish": 153,
+    "fpa": 1.34
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Orange County",
     "species": "Sheephead",
-    "trips": 2,
-    "anglers": 67,
-    "fish": 5,
-    "fpa": 0.07
+    "trips": 4,
+    "anglers": 132,
+    "fish": 13,
+    "fpa": 0.1
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Orange County",
     "species": "Whitefish",
-    "trips": 5,
-    "anglers": 140,
-    "fish": 224,
-    "fpa": 1.6
+    "trips": 7,
+    "anglers": 205,
+    "fish": 297,
+    "fpa": 1.45
   },
   {
     "year": 2026,
@@ -34504,9 +34554,9 @@
     "week": 52,
     "region": "San Diego County",
     "species": "Barracuda",
-    "trips": 1,
-    "anglers": 53,
-    "fish": 2,
+    "trips": 2,
+    "anglers": 77,
+    "fish": 3,
     "fpa": 0.04
   },
   {
@@ -34514,30 +34564,30 @@
     "week": 52,
     "region": "San Diego County",
     "species": "Bonito",
-    "trips": 1,
-    "anglers": 28,
-    "fish": 1,
-    "fpa": 0.04
+    "trips": 3,
+    "anglers": 79,
+    "fish": 24,
+    "fpa": 0.3
   },
   {
     "year": 2026,
     "week": 52,
     "region": "San Diego County",
     "species": "Calico Bass",
-    "trips": 2,
-    "anglers": 81,
-    "fish": 62,
-    "fpa": 0.77
+    "trips": 4,
+    "anglers": 132,
+    "fish": 80,
+    "fpa": 0.61
   },
   {
     "year": 2026,
     "week": 52,
     "region": "San Diego County",
     "species": "Calico Bass Released",
-    "trips": 1,
-    "anglers": 53,
-    "fish": 50,
-    "fpa": 0.94
+    "trips": 2,
+    "anglers": 80,
+    "fish": 120,
+    "fpa": 1.5
   },
   {
     "year": 2026,
@@ -34554,40 +34604,50 @@
     "week": 52,
     "region": "San Diego County",
     "species": "Sand Bass",
-    "trips": 2,
-    "anglers": 81,
-    "fish": 9,
-    "fpa": 0.11
-  },
-  {
-    "year": 2026,
-    "week": 52,
-    "region": "San Diego County",
-    "species": "Sheephead",
-    "trips": 1,
-    "anglers": 28,
-    "fish": 3,
-    "fpa": 0.11
-  },
-  {
-    "year": 2026,
-    "week": 52,
-    "region": "San Diego County",
-    "species": "Whitefish",
-    "trips": 1,
-    "anglers": 28,
-    "fish": 4,
+    "trips": 3,
+    "anglers": 105,
+    "fish": 15,
     "fpa": 0.14
   },
   {
     "year": 2026,
     "week": 52,
     "region": "San Diego County",
-    "species": "Yellowfin Tuna",
+    "species": "Sculpin",
     "trips": 1,
-    "anglers": 21,
+    "anglers": 24,
     "fish": 1,
-    "fpa": 0.05
+    "fpa": 0.04
+  },
+  {
+    "year": 2026,
+    "week": 52,
+    "region": "San Diego County",
+    "species": "Sheephead",
+    "trips": 2,
+    "anglers": 55,
+    "fish": 4,
+    "fpa": 0.07
+  },
+  {
+    "year": 2026,
+    "week": 52,
+    "region": "San Diego County",
+    "species": "Whitefish",
+    "trips": 3,
+    "anglers": 79,
+    "fish": 109,
+    "fpa": 1.38
+  },
+  {
+    "year": 2026,
+    "week": 52,
+    "region": "San Diego County",
+    "species": "Yellowfin Tuna",
+    "trips": 7,
+    "anglers": 193,
+    "fish": 575,
+    "fpa": 2.98
   },
   {
     "year": 2026,
@@ -34644,20 +34704,20 @@
     "week": 52,
     "region": "Ventura County",
     "species": "Bonito",
-    "trips": 3,
-    "anglers": 100,
-    "fish": 14,
-    "fpa": 0.14
+    "trips": 4,
+    "anglers": 120,
+    "fish": 19,
+    "fpa": 0.16
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Ventura County",
     "species": "Calico Bass",
-    "trips": 1,
-    "anglers": 30,
-    "fish": 32,
-    "fpa": 1.07
+    "trips": 3,
+    "anglers": 64,
+    "fish": 51,
+    "fpa": 0.8
   },
   {
     "year": 2026,
@@ -34684,60 +34744,60 @@
     "week": 52,
     "region": "Ventura County",
     "species": "Rockfish",
-    "trips": 4,
-    "anglers": 120,
-    "fish": 498,
-    "fpa": 4.15
+    "trips": 6,
+    "anglers": 154,
+    "fish": 635,
+    "fpa": 4.12
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Ventura County",
     "species": "Sand Bass",
-    "trips": 1,
-    "anglers": 30,
-    "fish": 16,
-    "fpa": 0.53
+    "trips": 2,
+    "anglers": 50,
+    "fish": 18,
+    "fpa": 0.36
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Ventura County",
     "species": "Sculpin",
-    "trips": 3,
-    "anglers": 100,
-    "fish": 34,
-    "fpa": 0.34
+    "trips": 5,
+    "anglers": 134,
+    "fish": 37,
+    "fpa": 0.28
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Ventura County",
     "species": "Sheephead",
-    "trips": 3,
-    "anglers": 81,
-    "fish": 48,
-    "fpa": 0.59
+    "trips": 5,
+    "anglers": 115,
+    "fish": 54,
+    "fpa": 0.47
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Ventura County",
     "species": "Whitefish",
-    "trips": 4,
-    "anglers": 120,
-    "fish": 771,
-    "fpa": 6.43
+    "trips": 6,
+    "anglers": 154,
+    "fish": 928,
+    "fpa": 6.03
   },
   {
     "year": 2026,
     "week": 52,
     "region": "Ventura County",
     "species": "Yellowtail",
-    "trips": 3,
-    "anglers": 81,
-    "fish": 8,
-    "fpa": 0.1
+    "trips": 4,
+    "anglers": 101,
+    "fish": 9,
+    "fpa": 0.09
   },
   {
     "year": 2025,
