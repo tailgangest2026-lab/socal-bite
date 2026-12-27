@@ -387,10 +387,10 @@
     "boat": "Native Sun",
     "landing": "22nd Street Landing",
     "region": "Los Angeles County",
-    "trips": 31,
-    "anglers": 1130,
-    "fish": 4058,
-    "fpa": 3.59,
+    "trips": 32,
+    "anglers": 1171,
+    "fish": 4427,
+    "fpa": 3.78,
     "top_species_1": "Yellowfin Tuna",
     "top_species_2": "Sand Bass",
     "top_species_3": "Calico Bass"
@@ -435,10 +435,10 @@
     "boat": "Redondo Special",
     "landing": "Redondo Beach Sportfishing",
     "region": "Los Angeles County",
-    "trips": 64,
-    "anglers": 2321,
-    "fish": 6568,
-    "fpa": 2.83,
+    "trips": 65,
+    "anglers": 2357,
+    "fish": 6692,
+    "fpa": 2.84,
     "top_species_1": "Calico Bass Released",
     "top_species_2": "Calico Bass",
     "top_species_3": "Whitefish"
@@ -939,9 +939,9 @@
     "boat": "Sum Fun",
     "landing": "Dana Wharf Sportfishing",
     "region": "Orange County",
-    "trips": 103,
-    "anglers": 3065,
-    "fish": 11471,
+    "trips": 104,
+    "anglers": 3095,
+    "fish": 11563,
     "fpa": 3.74,
     "top_species_1": "Whitefish",
     "top_species_2": "Rockfish",
@@ -951,13 +951,25 @@
     "boat": "Western Pride",
     "landing": "Davey's Locker",
     "region": "Orange County",
-    "trips": 124,
-    "anglers": 4175,
-    "fish": 13017,
-    "fpa": 3.12,
+    "trips": 125,
+    "anglers": 4216,
+    "fish": 13311,
+    "fpa": 3.16,
     "top_species_1": "Bonito",
     "top_species_2": "Calico Bass",
-    "top_species_3": "Rockfish"
+    "top_species_3": "Whitefish"
+  },
+  {
+    "boat": "Freelance",
+    "landing": "Davey's Locker",
+    "region": "Orange County",
+    "trips": 110,
+    "anglers": 4887,
+    "fish": 15253,
+    "fpa": 3.12,
+    "top_species_1": "Bonito",
+    "top_species_2": "Yellowfin Tuna",
+    "top_species_3": "Whitefish"
   },
   {
     "boat": "Aggressor",
@@ -970,18 +982,6 @@
     "top_species_1": "Whitefish",
     "top_species_2": "Calico Bass Released",
     "top_species_3": "Calico Bass"
-  },
-  {
-    "boat": "Freelance",
-    "landing": "Davey's Locker",
-    "region": "Orange County",
-    "trips": 109,
-    "anglers": 4834,
-    "fish": 14732,
-    "fpa": 3.05,
-    "top_species_1": "Bonito",
-    "top_species_2": "Yellowfin Tuna",
-    "top_species_3": "Whitefish"
   },
   {
     "boat": "Patriot (Newport)",
@@ -1044,6 +1044,18 @@
     "top_species_3": "Calico Bass"
   },
   {
+    "boat": "Chubasco II",
+    "landing": "Oceanside Sea Center",
+    "region": "San Diego County",
+    "trips": 58,
+    "anglers": 1298,
+    "fish": 7120,
+    "fpa": 5.49,
+    "top_species_1": "Whitefish",
+    "top_species_2": "Calico Bass Released",
+    "top_species_3": "Bonito"
+  },
+  {
     "boat": "Little G",
     "landing": "H&M Landing",
     "region": "San Diego County",
@@ -1056,25 +1068,13 @@
     "top_species_3": "Yellowtail"
   },
   {
-    "boat": "Chubasco II",
-    "landing": "Oceanside Sea Center",
-    "region": "San Diego County",
-    "trips": 57,
-    "anglers": 1267,
-    "fish": 6845,
-    "fpa": 5.4,
-    "top_species_1": "Whitefish",
-    "top_species_2": "Calico Bass Released",
-    "top_species_3": "Bonito"
-  },
-  {
     "boat": "Pronto",
     "landing": "Oceanside Sea Center",
     "region": "San Diego County",
-    "trips": 31,
-    "anglers": 285,
-    "fish": 1447,
-    "fpa": 5.08,
+    "trips": 32,
+    "anglers": 289,
+    "fish": 1456,
+    "fpa": 5.04,
     "top_species_1": "Yellowfin Tuna",
     "top_species_2": "Calico Bass Released",
     "top_species_3": "Calico Bass"
@@ -1188,18 +1188,6 @@
     "top_species_3": "Bonito"
   },
   {
-    "boat": "Producer",
-    "landing": "H&M Landing",
-    "region": "San Diego County",
-    "trips": 23,
-    "anglers": 552,
-    "fish": 2102,
-    "fpa": 3.81,
-    "top_species_1": "Yellowfin Tuna",
-    "top_species_2": "Yellowtail",
-    "top_species_3": "Whitefish"
-  },
-  {
     "boat": "Lucky B Sportfishing",
     "landing": "Fisherman's Landing",
     "region": "San Diego County",
@@ -1236,6 +1224,18 @@
     "top_species_3": "Bluefin Tuna"
   },
   {
+    "boat": "Producer",
+    "landing": "H&M Landing",
+    "region": "San Diego County",
+    "trips": 24,
+    "anglers": 579,
+    "fish": 2102,
+    "fpa": 3.63,
+    "top_species_1": "Yellowfin Tuna",
+    "top_species_2": "Yellowtail",
+    "top_species_3": "Whitefish"
+  },
+  {
     "boat": "Horizon",
     "landing": "H&M Landing",
     "region": "San Diego County",
@@ -1251,10 +1251,10 @@
     "boat": "Malihini",
     "landing": "H&M Landing",
     "region": "San Diego County",
-    "trips": 32,
-    "anglers": 813,
-    "fish": 2798,
-    "fpa": 3.44,
+    "trips": 34,
+    "anglers": 863,
+    "fish": 2964,
+    "fpa": 3.43,
     "top_species_1": "Yellowfin Tuna",
     "top_species_2": "Calico Bass Released",
     "top_species_3": "Calico Bass"
@@ -1284,18 +1284,6 @@
     "top_species_3": "Yellowtail"
   },
   {
-    "boat": "Tomahawk",
-    "landing": "Fisherman's Landing",
-    "region": "San Diego County",
-    "trips": 21,
-    "anglers": 542,
-    "fish": 1707,
-    "fpa": 3.15,
-    "top_species_1": "Yellowfin Tuna",
-    "top_species_2": "Bonito",
-    "top_species_3": "Yellowtail"
-  },
-  {
     "boat": "Point Loma",
     "landing": "Point Loma Sportfishing",
     "region": "San Diego County",
@@ -1308,13 +1296,25 @@
     "top_species_3": "Yellowtail"
   },
   {
+    "boat": "Tomahawk",
+    "landing": "Fisherman's Landing",
+    "region": "San Diego County",
+    "trips": 22,
+    "anglers": 577,
+    "fish": 1722,
+    "fpa": 2.98,
+    "top_species_1": "Yellowfin Tuna",
+    "top_species_2": "Bonito",
+    "top_species_3": "Yellowtail"
+  },
+  {
     "boat": "Old Glory",
     "landing": "H&M Landing",
     "region": "San Diego County",
-    "trips": 15,
-    "anglers": 334,
-    "fish": 998,
-    "fpa": 2.99,
+    "trips": 16,
+    "anglers": 361,
+    "fish": 1016,
+    "fpa": 2.81,
     "top_species_1": "Yellowfin Tuna",
     "top_species_2": "Yellowtail",
     "top_species_3": "Whitefish"
@@ -1335,37 +1335,13 @@
     "boat": "Dolphin",
     "landing": "Fisherman's Landing",
     "region": "San Diego County",
-    "trips": 85,
-    "anglers": 3166,
+    "trips": 86,
+    "anglers": 3207,
     "fish": 8754,
-    "fpa": 2.77,
+    "fpa": 2.73,
     "top_species_1": "Calico Bass",
     "top_species_2": "Calico Bass Released",
     "top_species_3": "Yellowfin Tuna"
-  },
-  {
-    "boat": "San Diego",
-    "landing": "Seaforth Sportfishing",
-    "region": "San Diego County",
-    "trips": 69,
-    "anglers": 2385,
-    "fish": 6549,
-    "fpa": 2.75,
-    "top_species_1": "Yellowfin Tuna",
-    "top_species_2": "Yellowtail",
-    "top_species_3": "Sand Bass"
-  },
-  {
-    "boat": "Blue Horizon",
-    "landing": "Oceanside Sea Center",
-    "region": "San Diego County",
-    "trips": 28,
-    "anglers": 563,
-    "fish": 1544,
-    "fpa": 2.74,
-    "top_species_1": "Yellowfin Tuna",
-    "top_species_2": "Whitefish",
-    "top_species_3": "Sand Bass"
   },
   {
     "boat": "Pacifica",
@@ -1380,6 +1356,18 @@
     "top_species_3": "Bluefin Tuna"
   },
   {
+    "boat": "San Diego",
+    "landing": "Seaforth Sportfishing",
+    "region": "San Diego County",
+    "trips": 70,
+    "anglers": 2418,
+    "fish": 6584,
+    "fpa": 2.72,
+    "top_species_1": "Yellowfin Tuna",
+    "top_species_2": "Yellowtail",
+    "top_species_3": "Sand Bass"
+  },
+  {
     "boat": "Poseidon",
     "landing": "H&M Landing",
     "region": "San Diego County",
@@ -1390,6 +1378,18 @@
     "top_species_1": "Yellowtail",
     "top_species_2": "",
     "top_species_3": ""
+  },
+  {
+    "boat": "Blue Horizon",
+    "landing": "Oceanside Sea Center",
+    "region": "San Diego County",
+    "trips": 29,
+    "anglers": 592,
+    "fish": 1583,
+    "fpa": 2.67,
+    "top_species_1": "Yellowfin Tuna",
+    "top_species_2": "Whitefish",
+    "top_species_3": "Sand Bass"
   },
   {
     "boat": "Pacific Queen",
@@ -1407,10 +1407,10 @@
     "boat": "Sea Watch",
     "landing": "Seaforth Sportfishing",
     "region": "San Diego County",
-    "trips": 69,
-    "anglers": 1977,
-    "fish": 4955,
-    "fpa": 2.51,
+    "trips": 70,
+    "anglers": 2007,
+    "fish": 4985,
+    "fpa": 2.48,
     "top_species_1": "Yellowfin Tuna",
     "top_species_2": "Calico Bass Released",
     "top_species_3": "Calico Bass"
@@ -1428,25 +1428,13 @@
     "top_species_3": "Calico Bass"
   },
   {
-    "boat": "Electra",
-    "landing": "Helgrens Sportfishing",
-    "region": "San Diego County",
-    "trips": 13,
-    "anglers": 349,
-    "fish": 719,
-    "fpa": 2.06,
-    "top_species_1": "Yellowfin Tuna",
-    "top_species_2": "Yellowtail",
-    "top_species_3": "Bonito"
-  },
-  {
     "boat": "Premier",
     "landing": "H&M Landing",
     "region": "San Diego County",
-    "trips": 87,
-    "anglers": 2981,
-    "fish": 6122,
-    "fpa": 2.05,
+    "trips": 88,
+    "anglers": 2993,
+    "fish": 6163,
+    "fpa": 2.06,
     "top_species_1": "Bonito",
     "top_species_2": "Sand Bass",
     "top_species_3": "Calico Bass"
@@ -1474,6 +1462,18 @@
     "top_species_1": "Yellowfin Tuna",
     "top_species_2": "Calico Bass",
     "top_species_3": "Yellowtail"
+  },
+  {
+    "boat": "Electra",
+    "landing": "Helgrens Sportfishing",
+    "region": "San Diego County",
+    "trips": 14,
+    "anglers": 378,
+    "fish": 724,
+    "fpa": 1.92,
+    "top_species_1": "Yellowfin Tuna",
+    "top_species_2": "Yellowtail",
+    "top_species_3": "Bonito"
   },
   {
     "boat": "Islander",
@@ -1515,9 +1515,9 @@
     "boat": "New Seaforth",
     "landing": "Seaforth Sportfishing",
     "region": "San Diego County",
-    "trips": 135,
-    "anglers": 5323,
-    "fish": 9005,
+    "trips": 136,
+    "anglers": 5375,
+    "fish": 9100,
     "fpa": 1.69,
     "top_species_1": "Calico Bass Released",
     "top_species_2": "Calico Bass",
@@ -1860,6 +1860,18 @@
     "top_species_3": "Bonito"
   },
   {
+    "boat": "3/4 Day",
+    "landing": "5 Sand Bass, 115 Sculpin, 15 Whitefish",
+    "region": "SoCal",
+    "trips": 1,
+    "anglers": 24,
+    "fish": 95,
+    "fpa": 3.96,
+    "top_species_1": "Whitefish",
+    "top_species_2": "Sheephead",
+    "top_species_3": "Calico Bass"
+  },
+  {
     "boat": "Californian",
     "landing": "Ventura Harbor Sportfishing",
     "region": "SoCal",
@@ -1870,6 +1882,18 @@
     "top_species_1": "Bonito",
     "top_species_2": "Whitefish",
     "top_species_3": "Rockfish"
+  },
+  {
+    "boat": "1/2 Day AM",
+    "landing": "3 Sand Bass, 84 Sculpin, 9 Sheephead, 29 Whitefish, 1 Bonito",
+    "region": "SoCal",
+    "trips": 1,
+    "anglers": 41,
+    "fish": 84,
+    "fpa": 2.05,
+    "top_species_1": "Sculpin",
+    "top_species_2": "Calico Bass",
+    "top_species_3": "Whitefish"
   },
   {
     "boat": "Mirage",
@@ -1932,6 +1956,18 @@
     "top_species_3": "Calico Bass"
   },
   {
+    "boat": "Gentleman",
+    "landing": "Channel Islands Sportfishing",
+    "region": "Ventura County",
+    "trips": 50,
+    "anglers": 1477,
+    "fish": 11772,
+    "fpa": 7.97,
+    "top_species_1": "Whitefish",
+    "top_species_2": "Rockfish",
+    "top_species_3": "Calico Bass"
+  },
+  {
     "boat": "Island Tak",
     "landing": "Channel Islands Sportfishing",
     "region": "Ventura County",
@@ -1944,27 +1980,15 @@
     "top_species_3": "Whitefish"
   },
   {
-    "boat": "Gentleman",
-    "landing": "Channel Islands Sportfishing",
-    "region": "Ventura County",
-    "trips": 49,
-    "anglers": 1433,
-    "fish": 11196,
-    "fpa": 7.81,
-    "top_species_1": "Whitefish",
-    "top_species_2": "Rockfish",
-    "top_species_3": "Calico Bass"
-  },
-  {
     "boat": "Aloha Spirit",
     "landing": "Channel Islands Sportfishing",
     "region": "Ventura County",
-    "trips": 88,
-    "anglers": 2073,
-    "fish": 15921,
-    "fpa": 7.68,
-    "top_species_1": "Whitefish",
-    "top_species_2": "Rockfish",
+    "trips": 89,
+    "anglers": 2103,
+    "fish": 16281,
+    "fpa": 7.74,
+    "top_species_1": "Rockfish",
+    "top_species_2": "Whitefish",
     "top_species_3": "Calico Bass"
   },
   {
